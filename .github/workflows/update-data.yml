@@ -1,13 +1,19 @@
 name: Actualizar lesiones y descanso
 on:
   schedule:
-    - cron: "*/30 * * * *"      # cada 30 min (UTC; GitHub puede retrasarlo unos minutos)
+    - cron: "7,37 * * * *"        # cada 30 min (UTC; minutos 7 y 37 para evitar la hora pico de GitHub)
+  push:                          # también corre al subir tus CSV diarios
+    paths: ["players.csv", "schedule.csv", "nbapreds.csv", "nbaresults.csv", "splits.csv"]
   workflow_dispatch:             # botón manual en la pestaña Actions
 permissions:
   contents: write
+concurrency:
+  group: update-data
+  cancel-in-progress: false
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -15,8 +21,9 @@ jobs:
       - run: pip install pdfplumber
       - run: python scripts/update_data.py
       - name: Commit si hay cambios
+        if: always()
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
           git add injuries.csv rest.csv
-          git diff --staged --quiet || (git commit -m "Auto: lesiones y descanso" && git push)
+          git diff --staged --quiet || (git commit -m "Auto: lesiones y descanso" && git pull --rebase && git push)
