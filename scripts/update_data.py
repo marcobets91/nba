@@ -39,16 +39,17 @@ def load_players(path="players.csv"):
                  for l in open(path, encoding="utf-8-sig").read().splitlines()]
     except FileNotFoundError:
         print("players.csv no encontrado: las lesiones se listan sin PER ni MPG"); return d
-    i = next((k for k, l in enumerate(lines) if re.search(r"(^|,)Player(,|$)", l) and re.search(r"(^|,)(MP|MPG|MIN)\W*(,|$)", l, re.I)), None)
+    i = next((k for k, l in enumerate(lines) if re.search(r"(^|[,;])Player([,;]|$)", l) and re.search(r"(^|[,;])(MP|MPG|MIN)\W*([,;]|$)", l, re.I)), None)
     if i is None: print("players.csv: no se encontró encabezado con Player y MP"); return d
+    delim = ";" if lines[i].count(";") > lines[i].count(",") else ","
     rows = []
-    for r in csv.DictReader(lines[i:]):
+    for r in csv.DictReader(lines[i:], delimiter=delim):
         r = {re.sub(r"[^a-z]", "", (k or "").lower()): v for k, v in r.items()}
         name = r.get("player")
         if not name or name == "Player": continue                     # filas de encabezado repetidas
-        try: mp = float(r.get("mpg") or r.get("mp") or r.get("min"))
+        try: mp = float(str(r.get("mpg") or r.get("mp") or r.get("min")).replace(",", "."))
         except (TypeError, ValueError): continue
-        try: per = float(r.get("per"))
+        try: per = float(str(r.get("per")).replace(",", "."))
         except (TypeError, ValueError): per = None
         try: g = float(r.get("g") or 0)
         except ValueError: g = 0
@@ -108,7 +109,7 @@ def parse_pdf(data):
 
 def build_injuries(now):
     data, t, url = latest_pdf(now)
-    if not data: print("No se encontró reporte de lesiones"); return
+    if not data: raise RuntimeError("No se encontró ningún reporte de lesiones en las últimas 50 h (¿cambió el nombre del PDF?)")
     print("Reporte:", url)
     players, out = load_players(), []
     for r in parse_pdf(data):
@@ -123,6 +124,10 @@ def build_injuries(now):
     with open("injuries.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(out[0].keys()) if out else ["report_et"]); w.writeheader(); w.writerows(out)
     print("injuries.csv:", len(out), "filas")
+    nom = [r for r in out if r["player"] and not re.search(r"g league", r["reason"], re.I)]
+    sin = sorted({r["player"] for r in nom if r["per"] == ""})
+    print(f"Jugadores con PER: {len(nom) - sum(1 for r in nom if r['per'] == '')} de {len(nom)}")
+    if sin: print("Sin PER (no encontrados en players.csv):", "; ".join(sin[:25]))
 
 # ---------- descanso ----------
 ABBR = {"Atlanta Hawks": "ATL", "Boston Celtics": "BOS", "Brooklyn Nets": "BKN", "Charlotte Hornets": "CHA", "Chicago Bulls": "CHI",
@@ -185,7 +190,8 @@ def build_rest(now):
     print("rest.csv:", len(rows), "partidos")
 
 if __name__ == "__main__":
-    now = dt.datetime.now(ET)
+    now = dt.datetime.now(ET); failed = False
     for fn in (build_injuries, build_rest):
         try: fn(now)
-        except Exception as e: print("ERROR en", fn.__name__, "->", e)
+        except Exception as e: print("ERROR en", fn.__name__, "->", e); failed = True
+    sys.exit(1 if failed else 0)      # la Action sale en rojo si algo falló (antes quedaba en verde aunque no actualizara)
