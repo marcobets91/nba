@@ -1,22 +1,22 @@
 report_et,game_date,game_time,matchup,team,player,status,reason,mpg,per,key
-2026-12-04 10:00,2026-12-04,07:00 (ET),PHI@ATL,Philadelphia 76ers,"Brown, Jaylen",Out,Management Injury/Illness - Right Achilles Tendon,33.2,18.5,1
-2026-12-04 10:00,2026-12-04,07:00 (ET),PHI@ATL,Philadelphia 76ers,"Hukporti, Ariel",Out,Rupture / Tear Injury/Illness - Left Hamstring Injury,,,0
-2026-12-04 10:00,2026-12-04,07:00 (ET),PHI@ATL,Philadelphia 76ers,"Wade, Dean",Out,Management,26.6,9.8,0
-2026-12-04 10:00,2026-12-04,07:00 (ET),PHI@ATL,Atlanta Hawks,"Castro, Rafael",Questionable,G League - Two-Way,,,0
-2026-12-04 10:00,2026-12-04,07:00 (ET),PHI@ATL,Atlanta Hawks,"Gueye, Mouhamed",Out,Injury/Illness - Left Foot Fracture,,,0
-2026-12-04 10:00,2026-12-04,07:00 (ET),PHI@ATL,Atlanta Hawks,"McCollum, CJ",Out,Injury/Illness - Left Calf Strain,26.4,14.9,0
-2026-12-04 10:00,2026-12-04,07:00 (ET),PHI@ATL,Atlanta Hawks,"Newell, Asa",Out,Injury/Illness - Left Great Toe Surgery Injury/Illness - Right ACL Repair /,11.0,9.9,0
-2026-12-04 10:00,2026-12-04,07:00 (ET),PHI@ATL,Atlanta Hawks,"Veesaar, Henri",Out,Surgery,,,0
-2026-12-04 10:00,2026-12-04,07:00 (ET),PHI@ATL,Atlanta Hawks,"Wilson, Jalen",Questionable,G League - Two-Way,,,0
-2026-12-04 10:00,2026-12-04,09:30 (ET),SAS@DAL,San Antonio Spurs,"Harris, Tobias",Out,Injury/Illness - Left Calf Strain,,,0
-2026-12-04 10:00,2026-12-04,09:30 (ET),SAS@DAL,San Antonio Spurs,"Quaintance, Jayden",Out,Injury/Illness - Right Knee Surgery,,,0
-2026-12-04 10:00,2026-12-04,09:30 (ET),SAS@DAL,Dallas Mavericks,"Biberovic, Tarik",Out,Injury/Illness - Right Heel Bursitis,,,0
-2026-12-04 10:00,2026-12-04,09:30 (ET),SAS@DAL,Dallas Mavericks,"de Larrea, Sergio",Out,Injury/Illness - Right Knee Sprain,11.5,11.1,0
-2026-12-04 10:00,2026-12-04,09:30 (ET),SAS@DAL,Dallas Mavericks,"Lawal, Tobi",Questionable,Injury/Illness - Right Groin Strain,4.5,13.2,0
-2026-12-04 10:00,2026-12-04,09:30 (ET),SAS@DAL,Dallas Mavericks,"Lively II, Dereck",Out,Injury/Illness - Right Foot Surgery,,,0
-2026-12-04 10:00,2026-12-04,09:30 (ET),SAS@DAL,Dallas Mavericks,"Martin, Caleb",Doubtful,Injury/Illness - Left Ankle Sprain Injury/Illness - Left Tibialis Posterior,21.9,14.4,0
-2026-12-04 10:00,2026-12-04,09:30 (ET),SAS@DAL,Dallas Mavericks,"Sasser, Marcus",Doubtful,Tendinopathy,13.8,8.1,0
-2026-12-04 10:00,2026-12-05,07:30 (ET),BOS@DET,Boston Celtics,,NOT YET SUBMITTED,,,,0
-2026-12-04 10:00,2026-12-05,07:30 (ET),BOS@DET,Detroit Pistons,,NOT YET SUBMITTED,,,,0
-2026-12-04 10:00,2026-12-05,10:00 (ET),MEM@POR,Memphis Grizzlies,,NOT YET SUBMITTED,,,,0
-2026-12-04 10:00,2026-12-05,10:00 (ET),MEM@POR,Portland Trail Blazers,,NOT YET SUBMITTED,,,,0
+2026-12-04 10:30,2026-12-04,07:00 (ET),PHI@ATL,Philadelphia 76ers,"Brown, Jaylen",Out,Management Injury/Illness - Right Achilles Tendon,33.2,18.5,1
+2026-12-04 10:30,2026-12-04,07:00 (ET),PHI@ATL,Philadelphia 76ers,"Hukporti, Ariel",Out,Rupture / Tear Injury/Illness - Left Hamstring Injury,,,0
+2026-12-04 10:30,2026-12-04,07:00 (ET),PHI@ATL,Philadelphia 76ers,"Wade, Dean",Out,Management,26.6,9.8,0
+2026-12-04 10:30,2026-12-04,07:00 (ET),PHI@ATL,Atlanta Hawks,"Castro, Rafael",Questionable,G League - Two-Way,,,0
+2026-12-04 10:30,2026-12-04,07:00 (ET),PHI@ATL,Atlanta Hawks,"Gueye, Mouhamed",Out,Injury/Illness - Left Foot Fracture,,,0
+2026-12-04 10:30,2026-12-04,07:00 (ET),PHI@ATL,Atlanta Hawks,"McCollum, CJ",Out,Injury/Illness - Left Calf Strain,26.4,14.9,0
+2026-12-04 10:30,2026-12-04,07:00 (ET),PHI@ATL,Atlanta Hawks,"Newell, Asa",Out,Injury/Illness - Left Great Toe Surgery Injury/Illness - Right ACL Repair /,11.0,9.9,0
+2026-12-04 10:30,2026-12-04,07:00 (ET),PHI@ATL,Atlanta Hawks,"Veesaar, Henri",Out,Surgery,,,0
+2026-12-04 10:30,2026-12-04,07:00 (ET),PHI@ATL,Atlanta Hawks,"Wilson, Jalen",Questionable,G League - Two-Way,,,0
+2026-12-04 10:30,2026-12-04,09:30 (ET),SAS@DAL,San Antonio Spurs,"Harris, Tobias",Out,Injury/Illness - Left Calf Strain,,,0
+2026-12-04 10:30,2026-12-04,09:30 (ET),SAS@DAL,San Antonio Spurs,"Quaintance, Jayden",Out,Injury/Illness - Right Knee Surgery,,,0
+2026-12-04 10:30,2026-12-04,09:30 (ET),SAS@DAL,Dallas Mavericks,"Biberovic, Tarik",Out,Injury/Illness - Right Heel Bursitis,,,0
+2026-12-04 10:30,2026-12-04,09:30 (ET),SAS@DAL,Dallas Mavericks,"de Larrea, Sergio",Out,Injury/Illness - Right Knee Sprain,11.5,11.1,0
+2026-12-04 10:30,2026-12-04,09:30 (ET),SAS@DAL,Dallas Mavericks,"Lawal, Tobi",Questionable,Injury/Illness - Right Groin Strain,4.5,13.2,0
+2026-12-04 10:30,2026-12-04,09:30 (ET),SAS@DAL,Dallas Mavericks,"Lively II, Dereck",Out,Injury/Illness - Right Foot Surgery,,,0
+2026-12-04 10:30,2026-12-04,09:30 (ET),SAS@DAL,Dallas Mavericks,"Martin, Caleb",Doubtful,Injury/Illness - Left Ankle Sprain Injury/Illness - Left Tibialis Posterior,21.9,14.4,0
+2026-12-04 10:30,2026-12-04,09:30 (ET),SAS@DAL,Dallas Mavericks,"Sasser, Marcus",Doubtful,Tendinopathy,13.8,8.1,0
+2026-12-04 10:30,2026-12-05,07:30 (ET),BOS@DET,Boston Celtics,,NOT YET SUBMITTED,,,,0
+2026-12-04 10:30,2026-12-05,07:30 (ET),BOS@DET,Detroit Pistons,,NOT YET SUBMITTED,,,,0
+2026-12-04 10:30,2026-12-05,10:00 (ET),MEM@POR,Memphis Grizzlies,,NOT YET SUBMITTED,,,,0
+2026-12-04 10:30,2026-12-05,10:00 (ET),MEM@POR,Portland Trail Blazers,,NOT YET SUBMITTED,,,,0
