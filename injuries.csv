@@ -1,33 +1,33 @@
 report_et,game_date,game_time,matchup,team,player,status,reason,mpg,per,key
-2026-12-05 06:00,2026-12-05,07:30 (ET),BOS@DET,Detroit Pistons,"Cunningham, Cade",Out,Tendinopathy Injury/Illness - Right Hamstring,34.8,21.9,1
-2026-12-05 06:00,2026-12-05,07:30 (ET),BOS@DET,Detroit Pistons,"Duren, Jalen",Out,"Strain, Left Ankle Sprain",19.0,30.0,1
-2026-12-05 06:00,2026-12-05,07:30 (ET),BOS@DET,Detroit Pistons,"Jones, Isaac",Questionable,G League - Two-Way,2.5,12.5,0
-2026-12-05 06:00,2026-12-05,07:30 (ET),BOS@DET,Detroit Pistons,"Okorie, Ebuka",Questionable,Injury/Illness - Left Oblique Strain,4.0,9.1,0
-2026-12-05 06:00,2026-12-05,07:30 (ET),BOS@DET,Detroit Pistons,"Onyenso, Ugonna",Out,G League - Two-Way Injury/Illness - Right Knee,,,0
-2026-12-05 06:00,2026-12-05,07:30 (ET),BOS@DET,Detroit Pistons,"Prince, Taurean",Out,Arthroscopy Injury/Illness - Right Medial Ankle,7.3,8.7,0
-2026-12-05 06:00,2026-12-05,10:00 (ET),MEM@POR,Memphis Grizzlies,"Boozer, Cameron",Out,Sprain,30.9,17.8,0
-2026-12-05 06:00,2026-12-05,10:00 (ET),MEM@POR,Memphis Grizzlies,"Grant, Jerami",Out,Injury/Illness - Left Calf Strain Injury/Illness - Left 5th Metatarsal,22.3,13.8,0
-2026-12-05 06:00,2026-12-05,10:00 (ET),MEM@POR,Memphis Grizzlies,"Jackson, GG",Out,Fracture,15.0,10.3,0
-2026-12-05 06:00,2026-12-05,10:00 (ET),MEM@POR,Memphis Grizzlies,"Lopez, Karim",Out,G League - On Assignment Injury/Illness - Lumbar Disc,3.0,16.7,0
-2026-12-05 06:00,2026-12-05,10:00 (ET),MEM@POR,Memphis Grizzlies,"Pippen Jr., Scotty",Out,Herniation,16.0,11.5,0
-2026-12-05 06:00,2026-12-05,10:00 (ET),MEM@POR,Memphis Grizzlies,"Saunders, Richie",Out,Injury/Illness - Right Knee Surgery Injury/Illness - Left Shoulder,,,0
-2026-12-05 06:00,2026-12-05,10:00 (ET),MEM@POR,Portland Trail Blazers,"Holiday, Jrue",Questionable,Inflammation / Soreness,28.1,17.0,0
-2026-12-05 06:00,2026-12-05,10:00 (ET),MEM@POR,Portland Trail Blazers,"Krejci, Vit",Out,Injury/Illness - Left Ankle Fracture Injury/Illness - Right Calf Injury,10.3,7.1,0
-2026-12-05 06:00,2026-12-05,10:00 (ET),MEM@POR,Portland Trail Blazers,"Lillard, Damian",Out,Management Injury/Illness - Right Meniscus,29.9,18.4,1
-2026-12-05 06:00,2026-12-05,10:00 (ET),MEM@POR,Portland Trail Blazers,"Sharpe, Shaedon",Out,Surgery,,,0
-2026-12-05 06:00,2026-12-05,10:00 (ET),MEM@POR,Portland Trail Blazers,"Williams III, Robert",Questionable,Injury/Illness - Gastrointestinal Illness,16.6,22.1,0
-2026-12-05 06:00,2026-12-05,10:00 (ET),MEM@POR,Portland Trail Blazers,"Yang, Hansen",Out,Injury/Illness - Left Ankle Sprain,,,0
-2026-12-05 06:00,2026-12-06,03:30 (ET),PHX@HOU,Phoenix Suns,,NOT YET SUBMITTED,,,,0
-2026-12-05 06:00,2026-12-06,03:30 (ET),PHX@HOU,Houston Rockets,,NOT YET SUBMITTED,,,,0
-2026-12-05 06:00,2026-12-06,05:00 (ET),MIL@UTA,Milwaukee Bucks,,NOT YET SUBMITTED,,,,0
-2026-12-05 06:00,2026-12-06,05:00 (ET),MIL@UTA,Utah Jazz,,NOT YET SUBMITTED,,,,0
-2026-12-05 06:00,2026-12-06,06:00 (ET),ORL@CLE,Orlando Magic,,NOT YET SUBMITTED,,,,0
-2026-12-05 06:00,2026-12-06,06:00 (ET),ORL@CLE,Cleveland Cavaliers,,NOT YET SUBMITTED,,,,0
-2026-12-05 06:00,2026-12-06,06:00 (ET),WAS@NYK,Washington Wizards,,NOT YET SUBMITTED,,,,0
-2026-12-05 06:00,2026-12-06,06:00 (ET),WAS@NYK,New York Knicks,,NOT YET SUBMITTED,,,,0
-2026-12-05 06:00,2026-12-06,07:00 (ET),LAC@MIN,LA Clippers,,NOT YET SUBMITTED,,,,0
-2026-12-05 06:00,2026-12-06,07:00 (ET),LAC@MIN,Minnesota Timberwolves,,NOT YET SUBMITTED,,,,0
-2026-12-05 06:00,2026-12-06,07:00 (ET),LAL@OKC,Los Angeles Lakers,,NOT YET SUBMITTED,,,,0
-2026-12-05 06:00,2026-12-06,07:00 (ET),LAL@OKC,Oklahoma City Thunder,,NOT YET SUBMITTED,,,,0
-2026-12-05 06:00,2026-12-06,09:00 (ET),SAC@DEN,Sacramento Kings,,NOT YET SUBMITTED,,,,0
-2026-12-05 06:00,2026-12-06,09:00 (ET),SAC@DEN,Denver Nuggets,,NOT YET SUBMITTED,,,,0
+2026-12-05 06:30,2026-12-05,07:30 (ET),BOS@DET,Detroit Pistons,"Cunningham, Cade",Out,Tendinopathy Injury/Illness - Right Hamstring,34.8,21.9,1
+2026-12-05 06:30,2026-12-05,07:30 (ET),BOS@DET,Detroit Pistons,"Duren, Jalen",Out,"Strain, Left Ankle Sprain",19.0,30.0,1
+2026-12-05 06:30,2026-12-05,07:30 (ET),BOS@DET,Detroit Pistons,"Jones, Isaac",Questionable,G League - Two-Way,2.5,12.5,0
+2026-12-05 06:30,2026-12-05,07:30 (ET),BOS@DET,Detroit Pistons,"Okorie, Ebuka",Questionable,Injury/Illness - Left Oblique Strain,4.0,9.1,0
+2026-12-05 06:30,2026-12-05,07:30 (ET),BOS@DET,Detroit Pistons,"Onyenso, Ugonna",Out,G League - Two-Way Injury/Illness - Right Knee,,,0
+2026-12-05 06:30,2026-12-05,07:30 (ET),BOS@DET,Detroit Pistons,"Prince, Taurean",Out,Arthroscopy Injury/Illness - Right Medial Ankle,7.3,8.7,0
+2026-12-05 06:30,2026-12-05,10:00 (ET),MEM@POR,Memphis Grizzlies,"Boozer, Cameron",Out,Sprain,30.9,17.8,0
+2026-12-05 06:30,2026-12-05,10:00 (ET),MEM@POR,Memphis Grizzlies,"Grant, Jerami",Out,Injury/Illness - Left Calf Strain Injury/Illness - Left 5th Metatarsal,22.3,13.8,0
+2026-12-05 06:30,2026-12-05,10:00 (ET),MEM@POR,Memphis Grizzlies,"Jackson, GG",Out,Fracture,15.0,10.3,0
+2026-12-05 06:30,2026-12-05,10:00 (ET),MEM@POR,Memphis Grizzlies,"Lopez, Karim",Out,G League - On Assignment Injury/Illness - Lumbar Disc,3.0,16.7,0
+2026-12-05 06:30,2026-12-05,10:00 (ET),MEM@POR,Memphis Grizzlies,"Pippen Jr., Scotty",Out,Herniation,16.0,11.5,0
+2026-12-05 06:30,2026-12-05,10:00 (ET),MEM@POR,Memphis Grizzlies,"Saunders, Richie",Out,Injury/Illness - Right Knee Surgery Injury/Illness - Left Shoulder,,,0
+2026-12-05 06:30,2026-12-05,10:00 (ET),MEM@POR,Portland Trail Blazers,"Holiday, Jrue",Questionable,Inflammation / Soreness,28.1,17.0,0
+2026-12-05 06:30,2026-12-05,10:00 (ET),MEM@POR,Portland Trail Blazers,"Krejci, Vit",Out,Injury/Illness - Left Ankle Fracture Injury/Illness - Right Calf Injury,10.3,7.1,0
+2026-12-05 06:30,2026-12-05,10:00 (ET),MEM@POR,Portland Trail Blazers,"Lillard, Damian",Out,Management Injury/Illness - Right Meniscus,29.9,18.4,1
+2026-12-05 06:30,2026-12-05,10:00 (ET),MEM@POR,Portland Trail Blazers,"Sharpe, Shaedon",Out,Surgery,,,0
+2026-12-05 06:30,2026-12-05,10:00 (ET),MEM@POR,Portland Trail Blazers,"Williams III, Robert",Questionable,Injury/Illness - Gastrointestinal Illness,16.6,22.1,0
+2026-12-05 06:30,2026-12-05,10:00 (ET),MEM@POR,Portland Trail Blazers,"Yang, Hansen",Out,Injury/Illness - Left Ankle Sprain,,,0
+2026-12-05 06:30,2026-12-06,03:30 (ET),PHX@HOU,Phoenix Suns,,NOT YET SUBMITTED,,,,0
+2026-12-05 06:30,2026-12-06,03:30 (ET),PHX@HOU,Houston Rockets,,NOT YET SUBMITTED,,,,0
+2026-12-05 06:30,2026-12-06,05:00 (ET),MIL@UTA,Milwaukee Bucks,,NOT YET SUBMITTED,,,,0
+2026-12-05 06:30,2026-12-06,05:00 (ET),MIL@UTA,Utah Jazz,,NOT YET SUBMITTED,,,,0
+2026-12-05 06:30,2026-12-06,06:00 (ET),ORL@CLE,Orlando Magic,,NOT YET SUBMITTED,,,,0
+2026-12-05 06:30,2026-12-06,06:00 (ET),ORL@CLE,Cleveland Cavaliers,,NOT YET SUBMITTED,,,,0
+2026-12-05 06:30,2026-12-06,06:00 (ET),WAS@NYK,Washington Wizards,,NOT YET SUBMITTED,,,,0
+2026-12-05 06:30,2026-12-06,06:00 (ET),WAS@NYK,New York Knicks,,NOT YET SUBMITTED,,,,0
+2026-12-05 06:30,2026-12-06,07:00 (ET),LAC@MIN,LA Clippers,,NOT YET SUBMITTED,,,,0
+2026-12-05 06:30,2026-12-06,07:00 (ET),LAC@MIN,Minnesota Timberwolves,,NOT YET SUBMITTED,,,,0
+2026-12-05 06:30,2026-12-06,07:00 (ET),LAL@OKC,Los Angeles Lakers,,NOT YET SUBMITTED,,,,0
+2026-12-05 06:30,2026-12-06,07:00 (ET),LAL@OKC,Oklahoma City Thunder,,NOT YET SUBMITTED,,,,0
+2026-12-05 06:30,2026-12-06,09:00 (ET),SAC@DEN,Sacramento Kings,,NOT YET SUBMITTED,,,,0
+2026-12-05 06:30,2026-12-06,09:00 (ET),SAC@DEN,Denver Nuggets,,NOT YET SUBMITTED,,,,0
