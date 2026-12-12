@@ -1,60 +1,74 @@
 report_et,game_date,game_time,matchup,team,player,status,reason,mpg,per,key
-2026-12-11 18:30,2026-12-11,08:00 (ET),SAS@BOS,San Antonio Spurs,"Harper, Dylan",Questionable,Injury/Illness - Right Ankle Sprain,31.0,19.1,0
-2026-12-11 18:30,2026-12-11,08:00 (ET),SAS@BOS,San Antonio Spurs,"Harris, Tobias",Out,Injury/Illness - Left Calf Strain,,,0
-2026-12-11 18:30,2026-12-11,08:00 (ET),SAS@BOS,San Antonio Spurs,"Johnson, Keldon",Out,Injury/Illness - Right Hamstring Strain,24.0,12.7,0
-2026-12-11 18:30,2026-12-11,08:00 (ET),SAS@BOS,San Antonio Spurs,"Kornet, Luke",Out,Personal Reasons,15.3,14.7,0
-2026-12-11 18:30,2026-12-11,08:00 (ET),SAS@BOS,San Antonio Spurs,"Quaintance, Jayden",Out,Injury/Illness - Right Knee Surgery,,,0
-2026-12-11 18:30,2026-12-11,08:00 (ET),SAS@BOS,San Antonio Spurs,"Wembanyama, Victor",Questionable,Injury/Illness - Left Knee Contusion,30.8,37.2,0
-2026-12-11 18:30,2026-12-12,05:00 (ET),MIL@MEM,Milwaukee Bucks,"Jakucionis, Kasparas",Out,G League - On Assignment,17.6,14.8,0
-2026-12-11 18:30,2026-12-12,05:00 (ET),MIL@MEM,Milwaukee Bucks,"Jones, Kam",Out,G League - Two-Way Injury/Illness - Right Adductor,,,0
-2026-12-11 18:30,2026-12-12,05:00 (ET),MIL@MEM,Milwaukee Bucks,"Kuzma, Kyle",Out,soreness,27.9,12.4,0
-2026-12-11 18:30,2026-12-12,05:00 (ET),MIL@MEM,Milwaukee Bucks,"Markovic, Bogoljub",Out,G League - On Assignment Injury/Illness - Left Adductor,4.3,12.5,0
-2026-12-11 18:30,2026-12-12,05:00 (ET),MIL@MEM,Milwaukee Bucks,"Trent Jr., Gary",Questionable,soreness,11.7,6.7,0
-2026-12-11 18:30,2026-12-12,05:00 (ET),MIL@MEM,Milwaukee Bucks,"Turner, Myles",Out,Injury/Illness - Right MCL Sprain Injury/Illness - Right Medial Ankle,26.2,11.1,0
-2026-12-11 18:30,2026-12-12,05:00 (ET),MIL@MEM,Memphis Grizzlies,"Boozer, Cameron",Out,Sprain Injury/Illness - Left 5th Metatarsal,30.9,17.8,0
-2026-12-11 18:30,2026-12-12,05:00 (ET),MIL@MEM,Memphis Grizzlies,"Jackson, GG",Out,Fracture,15.0,10.3,0
-2026-12-11 18:30,2026-12-12,05:00 (ET),MIL@MEM,Memphis Grizzlies,"Jerome, Ty",Out,Injury/Illness - Right Hamstring Strain,29.5,21.3,1
-2026-12-11 18:30,2026-12-12,05:00 (ET),MIL@MEM,Memphis Grizzlies,"Lopez, Karim",Out,Injury/Illness - Right Hamstring Strain,3.0,16.7,0
-2026-12-11 18:30,2026-12-12,05:00 (ET),MIL@MEM,Memphis Grizzlies,"Saunders, Richie",Out,Injury/Illness - Right Knee Surgery,,,0
-2026-12-11 18:30,2026-12-12,07:00 (ET),CHA@WAS,Charlotte Hornets,"Ajayi, Michael",Out,G League - Two-Way,,,0
-2026-12-11 18:30,2026-12-12,07:00 (ET),CHA@WAS,Charlotte Hornets,"Boswell, Kylan",Out,G League - Two-Way,,,0
-2026-12-11 18:30,2026-12-12,07:00 (ET),CHA@WAS,Charlotte Hornets,"Hall, PJ",Out,G League - Two-Way,5.5,1.5,0
-2026-12-11 18:30,2026-12-12,07:00 (ET),CHA@WAS,Charlotte Hornets,"Knueppel, Kon",Out,Injury/Illness - Left Hamstring Strain,6.0,-2.6,0
-2026-12-11 18:30,2026-12-12,07:00 (ET),CHA@WAS,Charlotte Hornets,"McNeeley, Liam",Out,G League - On Assignment,8.0,3.7,0
-2026-12-11 18:30,2026-12-12,07:00 (ET),CHA@WAS,Charlotte Hornets,"Steinbach, Hannes",Out,G League - On Assignment,11.6,16.6,0
-2026-12-11 18:30,2026-12-12,07:00 (ET),CHA@WAS,Washington Wizards,"Champagnie, Justin",Out,Injury/Illness - Right Foot Surgery,18.2,21.5,1
-2026-12-11 18:30,2026-12-12,07:00 (ET),CHA@WAS,Washington Wizards,"Vukcevic, Tristan",Out,Injury/Illness - Left Hip Impingement Injury/Illness - Left ACL Repair /,,,0
-2026-12-11 18:30,2026-12-12,07:00 (ET),CHA@WAS,Washington Wizards,"Watkins, Jamir",Out,Surgery Injury/Illness - Right High Ankle,,,0
-2026-12-11 18:30,2026-12-12,07:30 (ET),ORL@PHI,Orlando Magic,"Banchero, Paolo",Out,Sprain,34.0,25.9,1
-2026-12-11 18:30,2026-12-12,07:30 (ET),ORL@PHI,Orlando Magic,"Castleton, Colin",Out,G League - Two-Way Injury/Illness - Left Knee Injury,3.2,30.1,0
-2026-12-11 18:30,2026-12-12,07:30 (ET),ORL@PHI,Orlando Magic,"Isaac, Jonathan",Out,Management,,,0
-2026-12-11 18:30,2026-12-12,07:30 (ET),ORL@PHI,Orlando Magic,"Morales, Alex",Questionable,Injury/Illness - Left Thumb Sprain Injury/Illness - Left Ankle injury,10.0,5.7,0
-2026-12-11 18:30,2026-12-12,07:30 (ET),ORL@PHI,Orlando Magic,"Nelson, Izaiyah",Out,recovery,,,0
-2026-12-11 18:30,2026-12-12,07:30 (ET),ORL@PHI,Orlando Magic,"Penda, Noah",Out,Injury/Illness - Right Partially torn hamstring Injury/Illness - Left Hamstring Injury,,,0
-2026-12-11 18:30,2026-12-12,07:30 (ET),ORL@PHI,Philadelphia 76ers,"Brown, Jaylen",Out,Management,33.2,18.5,1
-2026-12-11 18:30,2026-12-12,07:30 (ET),ORL@PHI,Philadelphia 76ers,"Edwards, Justin",Questionable,G League - On Assignment Injury/Illness - Right Achilles Tendon,5.1,6.2,0
-2026-12-11 18:30,2026-12-12,07:30 (ET),ORL@PHI,Philadelphia 76ers,"Hukporti, Ariel",Out,Rupture / Tear Injury/Illness - Left Hamstring Injury,,,0
-2026-12-11 18:30,2026-12-12,07:30 (ET),ORL@PHI,Philadelphia 76ers,"Wade, Dean",Out,Management; Illness Injury/Illness - Left Quadriceps,26.6,9.8,0
-2026-12-11 18:30,2026-12-12,08:00 (ET),GSW@CLE,Golden State Warriors,"Bassey, Charles",Questionable,Soreness Injury/Illness - Right ACL Repair /,16.8,21.8,0
-2026-12-11 18:30,2026-12-12,08:00 (ET),GSW@CLE,Golden State Warriors,"Butler III, Jimmy",Out,Surgery Injury/Illness - Right Neck Stiffness /,,,0
-2026-12-11 18:30,2026-12-12,08:00 (ET),GSW@CLE,Golden State Warriors,"Green, Draymond",Questionable,Soreness Injury/Illness - Right Low Back,25.8,9.0,0
-2026-12-11 18:30,2026-12-12,08:00 (ET),GSW@CLE,Golden State Warriors,"Melton, De'Anthony",Questionable,Tightness Injury/Illness - Left Patellar Tendon,23.1,13.4,0
-2026-12-11 18:30,2026-12-12,08:00 (ET),GSW@CLE,Golden State Warriors,"Moody, Moses",Out,Repair / Surgery,,,0
-2026-12-11 18:30,2026-12-12,08:00 (ET),GSW@CLE,Golden State Warriors,"Porzingis, Kristaps",Out,Not With Team,,,0
-2026-12-11 18:30,2026-12-12,08:00 (ET),GSW@CLE,Cleveland Cavaliers,"Diop, Khalifa",Out,G League - On Assignment,,,0
-2026-12-11 18:30,2026-12-12,08:00 (ET),GSW@CLE,Cleveland Cavaliers,"Porter Jr., Craig",Questionable,Injury/Illness - Illness,11.8,10.9,0
-2026-12-11 18:30,2026-12-12,08:00 (ET),GSW@CLE,Cleveland Cavaliers,"Thomas, Meleek",Questionable,Injury/Illness - Illness,23.1,16.1,0
-2026-12-11 18:30,2026-12-12,08:00 (ET),GSW@CLE,Cleveland Cavaliers,"Tomlin, Nae'Qwan",Out,Injury/Illness - Low Back Stress Reaction,,,0
-2026-12-11 18:30,2026-12-12,08:00 (ET),GSW@CLE,Cleveland Cavaliers,"Udeh Jr., Ernest",Out,G League - Two-Way,,,0
-2026-12-11 18:30,2026-12-12,08:30 (ET),NYK@MIA,New York Knicks,"Anunoby, OG",Questionable,Injury/Illness - Right Hamstring Strain,33.8,13.8,0
-2026-12-11 18:30,2026-12-12,08:30 (ET),NYK@MIA,New York Knicks,"Clarkson, Jordan",Out,Injury/Illness - Right Plantar Fasciitis,9.6,13.7,0
-2026-12-11 18:30,2026-12-12,08:30 (ET),NYK@MIA,New York Knicks,"McBride, Miles",Out,Injury/Illness - Left Athletic Pubalgia,17.2,12.5,0
-2026-12-11 18:30,2026-12-12,08:30 (ET),NYK@MIA,Miami Heat,"Antetokounmpo, Giannis",Available,Injury/Illness - Left Toe Soreness,32.3,30.0,0
-2026-12-11 18:30,2026-12-12,08:30 (ET),NYK@MIA,Miami Heat,"Larsson, Pelle",Doubtful,Injury/Illness - Left Ankle Sprain,28.6,12.6,0
-2026-12-11 18:30,2026-12-12,08:30 (ET),NYK@MIA,Miami Heat,"Thompson, Klay",Available,Injury/Illness - Left Ankle Sprain,24.6,14.2,0
-2026-12-11 18:30,2026-12-12,09:00 (ET),MIN@PHX,Minnesota Timberwolves,,NOT YET SUBMITTED,,,,0
-2026-12-11 18:30,2026-12-12,09:00 (ET),MIN@PHX,Phoenix Suns,,NOT YET SUBMITTED,,,,0
-2026-12-11 18:30,2026-12-12,09:30 (ET),DEN@UTA,Denver Nuggets,,NOT YET SUBMITTED,,,,0
-2026-12-11 18:30,2026-12-12,09:30 (ET),DEN@UTA,Utah Jazz,,NOT YET SUBMITTED,,,,0
-2026-12-11 18:30,2026-12-12,10:00 (ET),ATL@POR,Atlanta Hawks,,NOT YET SUBMITTED,,,,0
-2026-12-11 18:30,2026-12-12,10:00 (ET),ATL@POR,Portland Trail Blazers,,NOT YET SUBMITTED,,,,0
+2026-12-11 19:00,2026-12-11,08:00 (ET),SAS@BOS,San Antonio Spurs,"Harper, Dylan",Questionable,Injury/Illness - Right Ankle Sprain,31.0,19.1,0
+2026-12-11 19:00,2026-12-11,08:00 (ET),SAS@BOS,San Antonio Spurs,"Harris, Tobias",Out,Injury/Illness - Left Calf Strain,,,0
+2026-12-11 19:00,2026-12-11,08:00 (ET),SAS@BOS,San Antonio Spurs,"Johnson, Keldon",Out,Injury/Illness - Right Hamstring Strain,24.0,12.7,0
+2026-12-11 19:00,2026-12-11,08:00 (ET),SAS@BOS,San Antonio Spurs,"Kornet, Luke",Out,Personal Reasons,15.3,14.7,0
+2026-12-11 19:00,2026-12-11,08:00 (ET),SAS@BOS,San Antonio Spurs,"Quaintance, Jayden",Out,Injury/Illness - Right Knee Surgery,,,0
+2026-12-11 19:00,2026-12-11,08:00 (ET),SAS@BOS,San Antonio Spurs,"Wembanyama, Victor",Questionable,Injury/Illness - Left Knee Contusion,30.8,37.2,0
+2026-12-11 19:00,2026-12-12,05:00 (ET),MIL@MEM,Milwaukee Bucks,"Jakucionis, Kasparas",Out,G League - On Assignment,17.6,14.8,0
+2026-12-11 19:00,2026-12-12,05:00 (ET),MIL@MEM,Milwaukee Bucks,"Jones, Kam",Out,G League - Two-Way Injury/Illness - Right Adductor,,,0
+2026-12-11 19:00,2026-12-12,05:00 (ET),MIL@MEM,Milwaukee Bucks,"Kuzma, Kyle",Out,soreness,27.9,12.4,0
+2026-12-11 19:00,2026-12-12,05:00 (ET),MIL@MEM,Milwaukee Bucks,"Markovic, Bogoljub",Out,G League - On Assignment Injury/Illness - Left Adductor,4.3,12.5,0
+2026-12-11 19:00,2026-12-12,05:00 (ET),MIL@MEM,Milwaukee Bucks,"Trent Jr., Gary",Questionable,soreness,11.7,6.7,0
+2026-12-11 19:00,2026-12-12,05:00 (ET),MIL@MEM,Milwaukee Bucks,"Turner, Myles",Out,Injury/Illness - Right MCL Sprain Injury/Illness - Right Medial Ankle,26.2,11.1,0
+2026-12-11 19:00,2026-12-12,05:00 (ET),MIL@MEM,Memphis Grizzlies,"Boozer, Cameron",Out,Sprain Injury/Illness - Left 5th Metatarsal,30.9,17.8,0
+2026-12-11 19:00,2026-12-12,05:00 (ET),MIL@MEM,Memphis Grizzlies,"Jackson, GG",Out,Fracture,15.0,10.3,0
+2026-12-11 19:00,2026-12-12,05:00 (ET),MIL@MEM,Memphis Grizzlies,"Jerome, Ty",Out,Injury/Illness - Right Hamstring Strain,29.5,21.3,1
+2026-12-11 19:00,2026-12-12,05:00 (ET),MIL@MEM,Memphis Grizzlies,"Lopez, Karim",Out,Injury/Illness - Right Hamstring Strain,3.0,16.7,0
+2026-12-11 19:00,2026-12-12,05:00 (ET),MIL@MEM,Memphis Grizzlies,"Saunders, Richie",Out,Injury/Illness - Right Knee Surgery,,,0
+2026-12-11 19:00,2026-12-12,07:00 (ET),CHA@WAS,Charlotte Hornets,"Ajayi, Michael",Out,G League - Two-Way,,,0
+2026-12-11 19:00,2026-12-12,07:00 (ET),CHA@WAS,Charlotte Hornets,"Boswell, Kylan",Out,G League - Two-Way,,,0
+2026-12-11 19:00,2026-12-12,07:00 (ET),CHA@WAS,Charlotte Hornets,"Hall, PJ",Out,G League - Two-Way,5.5,1.5,0
+2026-12-11 19:00,2026-12-12,07:00 (ET),CHA@WAS,Charlotte Hornets,"Knueppel, Kon",Out,Injury/Illness - Left Hamstring Strain,6.0,-2.6,0
+2026-12-11 19:00,2026-12-12,07:00 (ET),CHA@WAS,Charlotte Hornets,"McNeeley, Liam",Out,G League - On Assignment,8.0,3.7,0
+2026-12-11 19:00,2026-12-12,07:00 (ET),CHA@WAS,Charlotte Hornets,"Steinbach, Hannes",Out,G League - On Assignment,11.6,16.6,0
+2026-12-11 19:00,2026-12-12,07:00 (ET),CHA@WAS,Washington Wizards,"Champagnie, Justin",Out,Injury/Illness - Right Foot Surgery,18.2,21.5,1
+2026-12-11 19:00,2026-12-12,07:00 (ET),CHA@WAS,Washington Wizards,"Vukcevic, Tristan",Out,Injury/Illness - Left Hip Impingement Injury/Illness - Left ACL Repair /,,,0
+2026-12-11 19:00,2026-12-12,07:00 (ET),CHA@WAS,Washington Wizards,"Watkins, Jamir",Out,Surgery Injury/Illness - Right High Ankle,,,0
+2026-12-11 19:00,2026-12-12,07:30 (ET),ORL@PHI,Orlando Magic,"Banchero, Paolo",Out,Sprain,34.0,25.9,1
+2026-12-11 19:00,2026-12-12,07:30 (ET),ORL@PHI,Orlando Magic,"Castleton, Colin",Out,G League - Two-Way Injury/Illness - Left Knee Injury,3.2,30.1,0
+2026-12-11 19:00,2026-12-12,07:30 (ET),ORL@PHI,Orlando Magic,"Isaac, Jonathan",Out,Management,,,0
+2026-12-11 19:00,2026-12-12,07:30 (ET),ORL@PHI,Orlando Magic,"Morales, Alex",Questionable,Injury/Illness - Left Thumb Sprain Injury/Illness - Left Ankle injury,10.0,5.7,0
+2026-12-11 19:00,2026-12-12,07:30 (ET),ORL@PHI,Orlando Magic,"Nelson, Izaiyah",Out,recovery,,,0
+2026-12-11 19:00,2026-12-12,07:30 (ET),ORL@PHI,Orlando Magic,"Penda, Noah",Out,Injury/Illness - Right Partially torn hamstring Injury/Illness - Left Hamstring Injury,,,0
+2026-12-11 19:00,2026-12-12,07:30 (ET),ORL@PHI,Philadelphia 76ers,"Brown, Jaylen",Out,Management,33.2,18.5,1
+2026-12-11 19:00,2026-12-12,07:30 (ET),ORL@PHI,Philadelphia 76ers,"Edwards, Justin",Questionable,G League - On Assignment Injury/Illness - Right Achilles Tendon,5.1,6.2,0
+2026-12-11 19:00,2026-12-12,07:30 (ET),ORL@PHI,Philadelphia 76ers,"Hukporti, Ariel",Out,Rupture / Tear Injury/Illness - Left Hamstring Injury,,,0
+2026-12-11 19:00,2026-12-12,07:30 (ET),ORL@PHI,Philadelphia 76ers,"Wade, Dean",Out,Management; Illness Injury/Illness - Left Quadriceps,26.6,9.8,0
+2026-12-11 19:00,2026-12-12,08:00 (ET),GSW@CLE,Golden State Warriors,"Bassey, Charles",Questionable,Soreness Injury/Illness - Right ACL Repair /,16.8,21.8,0
+2026-12-11 19:00,2026-12-12,08:00 (ET),GSW@CLE,Golden State Warriors,"Butler III, Jimmy",Out,Surgery Injury/Illness - Right Neck Stiffness /,,,0
+2026-12-11 19:00,2026-12-12,08:00 (ET),GSW@CLE,Golden State Warriors,"Green, Draymond",Questionable,Soreness Injury/Illness - Right Low Back,25.8,9.0,0
+2026-12-11 19:00,2026-12-12,08:00 (ET),GSW@CLE,Golden State Warriors,"Melton, De'Anthony",Questionable,Tightness Injury/Illness - Left Patellar Tendon,23.1,13.4,0
+2026-12-11 19:00,2026-12-12,08:00 (ET),GSW@CLE,Golden State Warriors,"Moody, Moses",Out,Repair / Surgery,,,0
+2026-12-11 19:00,2026-12-12,08:00 (ET),GSW@CLE,Golden State Warriors,"Porzingis, Kristaps",Out,Not With Team,,,0
+2026-12-11 19:00,2026-12-12,08:00 (ET),GSW@CLE,Cleveland Cavaliers,"Diop, Khalifa",Out,G League - On Assignment,,,0
+2026-12-11 19:00,2026-12-12,08:00 (ET),GSW@CLE,Cleveland Cavaliers,"Porter Jr., Craig",Questionable,Injury/Illness - Illness,11.8,10.9,0
+2026-12-11 19:00,2026-12-12,08:00 (ET),GSW@CLE,Cleveland Cavaliers,"Thomas, Meleek",Questionable,Injury/Illness - Illness,23.1,16.1,0
+2026-12-11 19:00,2026-12-12,08:00 (ET),GSW@CLE,Cleveland Cavaliers,"Tomlin, Nae'Qwan",Out,Injury/Illness - Low Back Stress Reaction,,,0
+2026-12-11 19:00,2026-12-12,08:00 (ET),GSW@CLE,Cleveland Cavaliers,"Udeh Jr., Ernest",Out,G League - Two-Way,,,0
+2026-12-11 19:00,2026-12-12,08:30 (ET),NYK@MIA,New York Knicks,"Anunoby, OG",Questionable,Injury/Illness - Right Hamstring Strain,33.8,13.8,0
+2026-12-11 19:00,2026-12-12,08:30 (ET),NYK@MIA,New York Knicks,"Clarkson, Jordan",Out,Injury/Illness - Right Plantar Fasciitis,9.6,13.7,0
+2026-12-11 19:00,2026-12-12,08:30 (ET),NYK@MIA,New York Knicks,"McBride, Miles",Out,Injury/Illness - Left Athletic Pubalgia,17.2,12.5,0
+2026-12-11 19:00,2026-12-12,08:30 (ET),NYK@MIA,Miami Heat,"Antetokounmpo, Giannis",Available,Injury/Illness - Left Toe Soreness,32.3,30.0,0
+2026-12-11 19:00,2026-12-12,08:30 (ET),NYK@MIA,Miami Heat,"Larsson, Pelle",Doubtful,Injury/Illness - Left Ankle Sprain,28.6,12.6,0
+2026-12-11 19:00,2026-12-12,08:30 (ET),NYK@MIA,Miami Heat,"Thompson, Klay",Available,Injury/Illness - Left Ankle Sprain,24.6,14.2,0
+2026-12-11 19:00,2026-12-12,09:00 (ET),MIN@PHX,Minnesota Timberwolves,"Ball, LaMelo",Out,Injury/Illness - Left Ankle Sprain,28.4,15.4,0
+2026-12-11 19:00,2026-12-12,09:00 (ET),MIN@PHX,Minnesota Timberwolves,"Beringer, Joan",Questionable,Injury/Illness - Left Knee Soreness,17.0,16.4,0
+2026-12-11 19:00,2026-12-12,09:00 (ET),MIN@PHX,Minnesota Timberwolves,"Clark, Jaylen",Questionable,Injury/Illness - Right Hamstring Strain Injury/Illness - Right Achilles Tendon,13.6,11.7,0
+2026-12-11 19:00,2026-12-12,09:00 (ET),MIN@PHX,Minnesota Timberwolves,"DiVincenzo, Donte",Out,Repair / Surgery Injury/Illness - Right Knee,,,0
+2026-12-11 19:00,2026-12-12,09:00 (ET),MIN@PHX,Minnesota Timberwolves,"Edwards, Anthony",Out,Arthroscopy,33.8,24.9,1
+2026-12-11 19:00,2026-12-12,09:00 (ET),MIN@PHX,Minnesota Timberwolves,"Zikarsky, Rocco",Out,G League - Two-Way,2.0,-13.7,0
+2026-12-11 19:00,2026-12-12,09:00 (ET),MIN@PHX,Phoenix Suns,,NOT YET SUBMITTED,,,,0
+2026-12-11 19:00,2026-12-12,09:30 (ET),DEN@UTA,Denver Nuggets,"Holmes II, DaRon",Out,G League - On Assignment,2.5,4.4,0
+2026-12-11 19:00,2026-12-12,09:30 (ET),DEN@UTA,Denver Nuggets,"Hopkins, Bryce",Out,G League - Two-Way,13.3,8.3,0
+2026-12-11 19:00,2026-12-12,09:30 (ET),DEN@UTA,Denver Nuggets,"Jones, Spencer",Out,Injury/Illness - Left Thumb Sprain,17.7,5.6,0
+2026-12-11 19:00,2026-12-12,09:30 (ET),DEN@UTA,Denver Nuggets,"Whitmore, Cam",Out,G League - Two-Way,8.0,22.3,0
+2026-12-11 19:00,2026-12-12,09:30 (ET),DEN@UTA,Utah Jazz,"Aidoo, Jonas",Out,G League - Two-Way,1.0,13.5,0
+2026-12-11 19:00,2026-12-12,09:30 (ET),DEN@UTA,Utah Jazz,"Bufkin, Kobe",Out,G League - Two-Way,1.0,0.0,0
+2026-12-11 19:00,2026-12-12,09:30 (ET),DEN@UTA,Utah Jazz,"Green, Josh",Out,Injury/Illness - Right Ankle Sprain,20.8,6.2,0
+2026-12-11 19:00,2026-12-12,09:30 (ET),DEN@UTA,Utah Jazz,"Ingram, Harrison",Out,G League - Two-Way,1.0,0.0,0
+2026-12-11 19:00,2026-12-12,09:30 (ET),DEN@UTA,Utah Jazz,"Jackson Jr., Jaren",Out,Injury/Illness - Right MCL Tear,26.0,14.9,0
+2026-12-11 19:00,2026-12-12,09:30 (ET),DEN@UTA,Utah Jazz,"Mykhailiuk, Svi",Questionable,Injury/Illness - Left Calf Strain,20.1,8.9,0
+2026-12-11 19:00,2026-12-12,09:30 (ET),DEN@UTA,Utah Jazz,"Nurkic, Jusuf",Questionable,Injury/Illness - Illness,19.5,29.7,0
+2026-12-11 19:00,2026-12-12,10:00 (ET),ATL@POR,Atlanta Hawks,,NOT YET SUBMITTED,,,,0
+2026-12-11 19:00,2026-12-12,10:00 (ET),ATL@POR,Portland Trail Blazers,,NOT YET SUBMITTED,,,,0
