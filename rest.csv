@@ -1,10 +1,4 @@
 date,road,home,road_rest,road_b2b,road_3in4,home_rest,home_b2b,home_3in4
-2026-12-13,BOS,BKN,10,0,0,10,0,0
-2026-12-13,DET,IND,10,0,0,9,0,0
-2026-12-13,HOU,CHI,11,0,0,9,0,0
-2026-12-13,LAC,SAS,10,0,0,9,0,0
-2026-12-13,NOP,SAC,10,0,0,10,0,0
-2026-12-13,TOR,OKC,9,0,0,10,0,0
 2026-12-14,ATL,PHX,1,0,0,1,0,0
 2026-12-14,BKN,DET,0,1,0,0,1,0
 2026-12-14,GSW,MEM,1,0,0,1,0,0
@@ -16,3 +10,5 @@ date,road,home,road_rest,road_b2b,road_3in4,home_rest,home_b2b,home_3in4
 2026-12-14,PHI,ORL,1,0,0,1,0,0
 2026-12-14,TOR,CHA,0,1,0,1,0,0
 2026-12-14,WAS,BOS,1,0,0,0,1,0
+2026-12-15,DEN,POR,2,0,0,2,0,0
+2026-12-15,SAS,CLE,1,0,0,2,0,0
