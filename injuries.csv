@@ -1,46 +1,52 @@
 report_et,game_date,game_time,matchup,team,player,status,reason,mpg,per,key
-2026-12-15 14:30,2026-12-15,08:00 (ET),SAS@CLE,San Antonio Spurs,"Fox, De'Aaron",Out,Injury/Illness - Right Hamstring Strain,29.1,13.4,0
-2026-12-15 14:30,2026-12-15,08:00 (ET),SAS@CLE,San Antonio Spurs,"Harper, Dylan",Questionable,Injury/Illness - Right Ankle Soreness,31.0,19.1,0
-2026-12-15 14:30,2026-12-15,08:00 (ET),SAS@CLE,San Antonio Spurs,"Johnson, Keldon",Out,Injury/Illness - Right Hamstring Strain,24.0,12.7,0
-2026-12-15 14:30,2026-12-15,08:00 (ET),SAS@CLE,San Antonio Spurs,"Kornet, Luke",Out,Personal Reasons,15.3,14.7,0
-2026-12-15 14:30,2026-12-15,08:00 (ET),SAS@CLE,San Antonio Spurs,"Quaintance, Jayden",Out,Injury/Illness - Right Knee Surgery,,,0
-2026-12-15 14:30,2026-12-15,08:00 (ET),SAS@CLE,Cleveland Cavaliers,"Diop, Khalifa",Out,G League - On Assignment,,,0
-2026-12-15 14:30,2026-12-15,08:00 (ET),SAS@CLE,Cleveland Cavaliers,"Mobley, Evan",Questionable,Injury/Illness - Illness Injury/Illness - Low Back Stress,32.0,19.9,0
-2026-12-15 14:30,2026-12-15,08:00 (ET),SAS@CLE,Cleveland Cavaliers,"Tomlin, Nae'Qwan",Out,Reaction,,,0
-2026-12-15 14:30,2026-12-15,08:00 (ET),SAS@CLE,Cleveland Cavaliers,"Udeh Jr., Ernest",Out,G League - Two-Way,,,0
-2026-12-15 14:30,2026-12-15,11:00 (ET),DEN@POR,Denver Nuggets,"Holmes II, DaRon",Out,G League - On Assignment,2.5,4.4,0
-2026-12-15 14:30,2026-12-15,11:00 (ET),DEN@POR,Denver Nuggets,"Hopkins, Bryce",Out,G League - Two-Way,13.3,8.3,0
-2026-12-15 14:30,2026-12-15,11:00 (ET),DEN@POR,Denver Nuggets,"Jones, Spencer",Out,Injury/Illness - Left Thumb Sprain,17.7,5.6,0
-2026-12-15 14:30,2026-12-15,11:00 (ET),DEN@POR,Denver Nuggets,"Whitmore, Cam",Out,G League - Two-Way,8.0,22.3,0
-2026-12-15 14:30,2026-12-15,11:00 (ET),DEN@POR,Portland Trail Blazers,"Camara, Toumani",Questionable,Injury/Illness - Illness,30.2,10.6,0
-2026-12-15 14:30,2026-12-15,11:00 (ET),DEN@POR,Portland Trail Blazers,"Holiday, Jrue",Out,Injury/Illness - Left Shoulder Strain,28.1,17.0,0
-2026-12-15 14:30,2026-12-15,11:00 (ET),DEN@POR,Portland Trail Blazers,"Krejci, Vit",Out,Injury/Illness - Left Ankle Fracture,10.3,7.1,0
-2026-12-15 14:30,2026-12-15,11:00 (ET),DEN@POR,Portland Trail Blazers,"Lillard, Damian",Doubtful,Injury/Illness - Right Calf Injury Management Injury/Illness - Right Meniscus,29.9,18.4,1
-2026-12-15 14:30,2026-12-15,11:00 (ET),DEN@POR,Portland Trail Blazers,"Sharpe, Shaedon",Out,Surgery,,,0
-2026-12-15 14:30,2026-12-15,11:00 (ET),DEN@POR,Portland Trail Blazers,"Yang, Hansen",Out,Injury/Illness - Left Ankle Sprain,,,0
-2026-12-15 14:30,2026-12-16,07:00 (ET),CLE@ORL,Cleveland Cavaliers,,NOT YET SUBMITTED,,,,0
-2026-12-15 14:30,2026-12-16,07:00 (ET),CLE@ORL,Orlando Magic,,NOT YET SUBMITTED,,,,0
-2026-12-15 14:30,2026-12-16,07:00 (ET),GSW@IND,Golden State Warriors,,NOT YET SUBMITTED,,,,0
-2026-12-15 14:30,2026-12-16,07:00 (ET),GSW@IND,Indiana Pacers,,NOT YET SUBMITTED,,,,0
-2026-12-15 14:30,2026-12-16,07:00 (ET),LAC@CHA,LA Clippers,,NOT YET SUBMITTED,,,,0
-2026-12-15 14:30,2026-12-16,07:00 (ET),LAC@CHA,Charlotte Hornets,,NOT YET SUBMITTED,,,,0
-2026-12-15 14:30,2026-12-16,07:00 (ET),PHX@DET,Phoenix Suns,,NOT YET SUBMITTED,,,,0
-2026-12-15 14:30,2026-12-16,07:00 (ET),PHX@DET,Detroit Pistons,,NOT YET SUBMITTED,,,,0
-2026-12-15 14:30,2026-12-16,07:00 (ET),WAS@BOS,Washington Wizards,,NOT YET SUBMITTED,,,,0
-2026-12-15 14:30,2026-12-16,07:00 (ET),WAS@BOS,Boston Celtics,,NOT YET SUBMITTED,,,,0
-2026-12-15 14:30,2026-12-16,07:30 (ET),DAL@BKN,Dallas Mavericks,,NOT YET SUBMITTED,,,,0
-2026-12-15 14:30,2026-12-16,07:30 (ET),DAL@BKN,Brooklyn Nets,,NOT YET SUBMITTED,,,,0
-2026-12-15 14:30,2026-12-16,07:30 (ET),SAS@TOR,San Antonio Spurs,,NOT YET SUBMITTED,,,,0
-2026-12-15 14:30,2026-12-16,07:30 (ET),SAS@TOR,Toronto Raptors,,NOT YET SUBMITTED,,,,0
-2026-12-15 14:30,2026-12-16,08:00 (ET),MIA@MEM,Miami Heat,,NOT YET SUBMITTED,,,,0
-2026-12-15 14:30,2026-12-16,08:00 (ET),MIA@MEM,Memphis Grizzlies,,NOT YET SUBMITTED,,,,0
-2026-12-15 14:30,2026-12-16,08:00 (ET),NYK@NOP,New York Knicks,,NOT YET SUBMITTED,,,,0
-2026-12-15 14:30,2026-12-16,08:00 (ET),NYK@NOP,New Orleans Pelicans,,NOT YET SUBMITTED,,,,0
-2026-12-15 14:30,2026-12-16,08:00 (ET),SAC@OKC,Sacramento Kings,,NOT YET SUBMITTED,,,,0
-2026-12-15 14:30,2026-12-16,08:00 (ET),SAC@OKC,Oklahoma City Thunder,,NOT YET SUBMITTED,,,,0
-2026-12-15 14:30,2026-12-16,08:00 (ET),UTA@CHI,Utah Jazz,,NOT YET SUBMITTED,,,,0
-2026-12-15 14:30,2026-12-16,08:00 (ET),UTA@CHI,Chicago Bulls,,NOT YET SUBMITTED,,,,0
-2026-12-15 14:30,2026-12-16,08:30 (ET),MIL@HOU,Milwaukee Bucks,,NOT YET SUBMITTED,,,,0
-2026-12-15 14:30,2026-12-16,08:30 (ET),MIL@HOU,Houston Rockets,,NOT YET SUBMITTED,,,,0
-2026-12-15 14:30,2026-12-16,09:30 (ET),LAL@MIN,Los Angeles Lakers,,NOT YET SUBMITTED,,,,0
-2026-12-15 14:30,2026-12-16,09:30 (ET),LAL@MIN,Minnesota Timberwolves,,NOT YET SUBMITTED,,,,0
+2026-12-15 15:00,2026-12-15,08:00 (ET),SAS@CLE,San Antonio Spurs,"Fox, De'Aaron",Out,Injury/Illness - Right Hamstring Strain,29.1,13.4,0
+2026-12-15 15:00,2026-12-15,08:00 (ET),SAS@CLE,San Antonio Spurs,"Harper, Dylan",Questionable,Injury/Illness - Right Ankle Soreness,31.0,19.1,0
+2026-12-15 15:00,2026-12-15,08:00 (ET),SAS@CLE,San Antonio Spurs,"Johnson, Keldon",Out,Injury/Illness - Right Hamstring Strain,24.0,12.7,0
+2026-12-15 15:00,2026-12-15,08:00 (ET),SAS@CLE,San Antonio Spurs,"Kornet, Luke",Out,Personal Reasons,15.3,14.7,0
+2026-12-15 15:00,2026-12-15,08:00 (ET),SAS@CLE,San Antonio Spurs,"Quaintance, Jayden",Out,Injury/Illness - Right Knee Surgery,,,0
+2026-12-15 15:00,2026-12-15,08:00 (ET),SAS@CLE,Cleveland Cavaliers,"Diop, Khalifa",Out,G League - On Assignment,,,0
+2026-12-15 15:00,2026-12-15,08:00 (ET),SAS@CLE,Cleveland Cavaliers,"Mobley, Evan",Questionable,Injury/Illness - Illness Injury/Illness - Low Back Stress,32.0,19.9,0
+2026-12-15 15:00,2026-12-15,08:00 (ET),SAS@CLE,Cleveland Cavaliers,"Tomlin, Nae'Qwan",Out,Reaction,,,0
+2026-12-15 15:00,2026-12-15,08:00 (ET),SAS@CLE,Cleveland Cavaliers,"Udeh Jr., Ernest",Out,G League - Two-Way,,,0
+2026-12-15 15:00,2026-12-15,11:00 (ET),DEN@POR,Denver Nuggets,"Holmes II, DaRon",Out,G League - On Assignment,2.5,4.4,0
+2026-12-15 15:00,2026-12-15,11:00 (ET),DEN@POR,Denver Nuggets,"Hopkins, Bryce",Out,G League - Two-Way,13.3,8.3,0
+2026-12-15 15:00,2026-12-15,11:00 (ET),DEN@POR,Denver Nuggets,"Jones, Spencer",Out,Injury/Illness - Left Thumb Sprain,17.7,5.6,0
+2026-12-15 15:00,2026-12-15,11:00 (ET),DEN@POR,Denver Nuggets,"Whitmore, Cam",Out,G League - Two-Way,8.0,22.3,0
+2026-12-15 15:00,2026-12-15,11:00 (ET),DEN@POR,Portland Trail Blazers,"Camara, Toumani",Questionable,Injury/Illness - Illness,30.2,10.6,0
+2026-12-15 15:00,2026-12-15,11:00 (ET),DEN@POR,Portland Trail Blazers,"Holiday, Jrue",Out,Injury/Illness - Left Shoulder Strain,28.1,17.0,0
+2026-12-15 15:00,2026-12-15,11:00 (ET),DEN@POR,Portland Trail Blazers,"Krejci, Vit",Out,Injury/Illness - Left Ankle Fracture,10.3,7.1,0
+2026-12-15 15:00,2026-12-15,11:00 (ET),DEN@POR,Portland Trail Blazers,"Lillard, Damian",Doubtful,Injury/Illness - Right Calf Injury Management Injury/Illness - Right Meniscus,29.9,18.4,1
+2026-12-15 15:00,2026-12-15,11:00 (ET),DEN@POR,Portland Trail Blazers,"Sharpe, Shaedon",Out,Surgery,,,0
+2026-12-15 15:00,2026-12-15,11:00 (ET),DEN@POR,Portland Trail Blazers,"Yang, Hansen",Out,Injury/Illness - Left Ankle Sprain,,,0
+2026-12-15 15:00,2026-12-16,07:00 (ET),CLE@ORL,Cleveland Cavaliers,,NOT YET SUBMITTED,,,,0
+2026-12-15 15:00,2026-12-16,07:00 (ET),CLE@ORL,Orlando Magic,,NOT YET SUBMITTED,,,,0
+2026-12-15 15:00,2026-12-16,07:00 (ET),GSW@IND,Golden State Warriors,,NOT YET SUBMITTED,,,,0
+2026-12-15 15:00,2026-12-16,07:00 (ET),GSW@IND,Indiana Pacers,,NOT YET SUBMITTED,,,,0
+2026-12-15 15:00,2026-12-16,07:00 (ET),LAC@CHA,LA Clippers,,NOT YET SUBMITTED,,,,0
+2026-12-15 15:00,2026-12-16,07:00 (ET),LAC@CHA,Charlotte Hornets,,NOT YET SUBMITTED,,,,0
+2026-12-15 15:00,2026-12-16,07:00 (ET),PHX@DET,Phoenix Suns,,NOT YET SUBMITTED,,,,0
+2026-12-15 15:00,2026-12-16,07:00 (ET),PHX@DET,Detroit Pistons,,NOT YET SUBMITTED,,,,0
+2026-12-15 15:00,2026-12-16,07:00 (ET),WAS@BOS,Washington Wizards,,NOT YET SUBMITTED,,,,0
+2026-12-15 15:00,2026-12-16,07:00 (ET),WAS@BOS,Boston Celtics,"Mitchell, Dillon",Out,G League - Two-Way,2.0,0.0,0
+2026-12-15 15:00,2026-12-16,07:00 (ET),WAS@BOS,Boston Celtics,"Pritchard, Payton",Probable,Personal Reasons,28.0,13.2,0
+2026-12-15 15:00,2026-12-16,07:00 (ET),WAS@BOS,Boston Celtics,"White, Derrick",Doubtful,Rest,29.8,13.7,0
+2026-12-15 15:00,2026-12-16,07:00 (ET),WAS@BOS,Boston Celtics,"Williams, Amari",Out,G League - Two-Way,,,0
+2026-12-15 15:00,2026-12-16,07:30 (ET),DAL@BKN,Dallas Mavericks,,NOT YET SUBMITTED,,,,0
+2026-12-15 15:00,2026-12-16,07:30 (ET),DAL@BKN,Brooklyn Nets,,NOT YET SUBMITTED,,,,0
+2026-12-15 15:00,2026-12-16,07:30 (ET),SAS@TOR,San Antonio Spurs,,NOT YET SUBMITTED,,,,0
+2026-12-15 15:00,2026-12-16,07:30 (ET),SAS@TOR,Toronto Raptors,,NOT YET SUBMITTED,,,,0
+2026-12-15 15:00,2026-12-16,08:00 (ET),MIA@MEM,Miami Heat,,NOT YET SUBMITTED,,,,0
+2026-12-15 15:00,2026-12-16,08:00 (ET),MIA@MEM,Memphis Grizzlies,,NOT YET SUBMITTED,,,,0
+2026-12-15 15:00,2026-12-16,08:00 (ET),NYK@NOP,New York Knicks,,NOT YET SUBMITTED,,,,0
+2026-12-15 15:00,2026-12-16,08:00 (ET),NYK@NOP,New Orleans Pelicans,,NOT YET SUBMITTED,,,,0
+2026-12-15 15:00,2026-12-16,08:00 (ET),SAC@OKC,Sacramento Kings,,NOT YET SUBMITTED,,,,0
+2026-12-15 15:00,2026-12-16,08:00 (ET),SAC@OKC,Oklahoma City Thunder,,NOT YET SUBMITTED,,,,0
+2026-12-15 15:00,2026-12-16,08:00 (ET),UTA@CHI,Utah Jazz,,NOT YET SUBMITTED,,,,0
+2026-12-15 15:00,2026-12-16,08:00 (ET),UTA@CHI,Chicago Bulls,"Awaka, Tobe",Out,G League - Two-Way,10.2,18.7,0
+2026-12-15 15:00,2026-12-16,08:00 (ET),UTA@CHI,Chicago Bulls,"Miller, Leonard",Questionable,Injury/Illness - Illness,14.0,11.2,0
+2026-12-15 15:00,2026-12-16,08:00 (ET),UTA@CHI,Chicago Bulls,"Sellers, Jaylin",Out,G League - Two-Way Injury/Illness - Right Metacarpal,10.0,15.9,0
+2026-12-15 15:00,2026-12-16,08:00 (ET),UTA@CHI,Chicago Bulls,"Wilson, Caleb",Out,Fracture,30.8,14.9,0
+2026-12-15 15:00,2026-12-16,08:30 (ET),MIL@HOU,Milwaukee Bucks,,NOT YET SUBMITTED,,,,0
+2026-12-15 15:00,2026-12-16,08:30 (ET),MIL@HOU,Houston Rockets,,NOT YET SUBMITTED,,,,0
+2026-12-15 15:00,2026-12-16,09:30 (ET),LAL@MIN,Los Angeles Lakers,,NOT YET SUBMITTED,,,,0
+2026-12-15 15:00,2026-12-16,09:30 (ET),LAL@MIN,Minnesota Timberwolves,,NOT YET SUBMITTED,,,,0
