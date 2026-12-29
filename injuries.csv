@@ -1,114 +1,122 @@
 report_et,game_date,game_time,matchup,team,player,status,reason,mpg,per,key
-2026-12-29 16:00,2026-12-29,07:00 (ET),CHI@ATL,Chicago Bulls,"Awaka, Tobe",Out,G League - Two-Way,10.2,18.7,0
-2026-12-29 16:00,2026-12-29,07:00 (ET),CHI@ATL,Chicago Bulls,"Claxton, Nic",Probable,Injury/Illness - Left Midfoot Sprain,21.3,15.9,0
-2026-12-29 16:00,2026-12-29,07:00 (ET),CHI@ATL,Chicago Bulls,"Collins, Zach",Questionable,Injury/Illness - Illness,12.1,7.3,0
-2026-12-29 16:00,2026-12-29,07:00 (ET),CHI@ATL,Chicago Bulls,"Sellers, Jaylin",Out,G League - Two-Way,10.0,15.9,0
-2026-12-29 16:00,2026-12-29,07:00 (ET),CHI@ATL,Chicago Bulls,"Smith, Jalen",Out,Injury/Illness - Left Calf Strain,25.6,20.6,1
-2026-12-29 16:00,2026-12-29,07:00 (ET),CHI@ATL,Chicago Bulls,"Swain, Dailyn",Out,G League - On Assignment,7.8,6.1,0
-2026-12-29 16:00,2026-12-29,07:00 (ET),CHI@ATL,Atlanta Hawks,"Castro, Rafael",Doubtful,G League - Two-Way,,,0
-2026-12-29 16:00,2026-12-29,07:00 (ET),CHI@ATL,Atlanta Hawks,"Gueye, Mouhamed",Out,Injury/Illness - Left Foot Fracture,,,0
-2026-12-29 16:00,2026-12-29,07:00 (ET),CHI@ATL,Atlanta Hawks,"Johnson, Jalen",Out,Injury/Illness - Left Ankle Sprain,33.9,18.0,1
-2026-12-29 16:00,2026-12-29,07:00 (ET),CHI@ATL,Atlanta Hawks,"Kispert, Corey",Questionable,Personal Reasons,12.9,22.8,0
-2026-12-29 16:00,2026-12-29,07:00 (ET),CHI@ATL,Atlanta Hawks,"McCollum, CJ",Probable,Injury/Illness - Left Calf Strain,26.4,14.9,0
-2026-12-29 16:00,2026-12-29,07:00 (ET),CHI@ATL,Atlanta Hawks,"Newell, Asa",Out,Injury/Illness - Left Great Toe Surgery Injury/Illness - Right ACL Repair /,11.0,9.9,0
-2026-12-29 16:00,2026-12-29,07:00 (ET),CHI@ATL,Atlanta Hawks,"Veesaar, Henri",Out,Surgery Injury/Illness - Left Achilles Tendinitis,,,0
-2026-12-29 16:00,2026-12-29,07:00 (ET),CHI@ATL,Atlanta Hawks,"Wiggins, Aaron",Out,/ Tendinopathy Injury/Illness - Right Knee Injury,25.3,14.4,0
-2026-12-29 16:00,2026-12-29,07:00 (ET),LAC@IND,LA Clippers,"Beal, Bradley",Out,Management,,,0
-2026-12-29 16:00,2026-12-29,07:00 (ET),LAC@IND,LA Clippers,"Garland, Darius",Doubtful,Injury/Illness - Left Ankle Sprain,32.9,15.0,0
-2026-12-29 16:00,2026-12-29,07:00 (ET),LAC@IND,LA Clippers,"Jackson, Isaiah",Probable,Injury/Illness - Illness,16.7,18.8,0
-2026-12-29 16:00,2026-12-29,07:00 (ET),LAC@IND,LA Clippers,"Martinelli, Nick",Out,G League - Two-Way Injury/Illness - Right Foot,4.3,22.0,0
-2026-12-29 16:00,2026-12-29,07:00 (ET),LAC@IND,LA Clippers,"Miller, Baba",Probable,Inflammation / Soreness Injury/Illness - Left Rotator Cuff,7.5,18.8,0
-2026-12-29 16:00,2026-12-29,07:00 (ET),LAC@IND,LA Clippers,"Miller, Jordan",Out,Surgery,,,0
-2026-12-29 16:00,2026-12-29,07:00 (ET),LAC@IND,Indiana Pacers,"Haliburton, Tyrese",Out,Injury/Illness - Left Hamstring Strain Injury/Illness - Left 5th Metatarsal,33.0,25.5,1
-2026-12-29 16:00,2026-12-29,07:00 (ET),LAC@IND,Indiana Pacers,"Jackson, Quenton",Out,Fracture (Jones Fracture),21.6,14.3,0
-2026-12-29 16:00,2026-12-29,07:00 (ET),LAC@IND,Indiana Pacers,"Sheppard, Ben",Out,Injury/Illness - Left Meniscus Surgery,12.0,1.8,0
-2026-12-29 16:00,2026-12-29,07:00 (ET),LAC@IND,Indiana Pacers,"Siakam, Pascal",Questionable,Personal Reasons,31.8,18.8,0
-2026-12-29 16:00,2026-12-29,07:00 (ET),LAC@IND,Indiana Pacers,"Walker, Jarace",Questionable,Injury/Illness - Illness Injury/Illness - Right High Ankle,17.5,9.4,0
-2026-12-29 16:00,2026-12-29,07:00 (ET),ORL@CHA,Orlando Magic,"Banchero, Paolo",Out,Sprain Injury/Illness - Left Ruptured pectoral,34.0,25.9,1
-2026-12-29 16:00,2026-12-29,07:00 (ET),ORL@CHA,Orlando Magic,"Bitadze, Goga",Out,tendon Injury/Illness - Left Knee Injury,15.1,15.3,0
-2026-12-29 16:00,2026-12-29,07:00 (ET),ORL@CHA,Orlando Magic,"Isaac, Jonathan",Out,Management Injury/Illness - Left Ankle injury,,,0
-2026-12-29 16:00,2026-12-29,07:00 (ET),ORL@CHA,Orlando Magic,"Nelson, Izaiyah",Out,recovery Injury/Illness - Right Partially torn,,,0
-2026-12-29 16:00,2026-12-29,07:00 (ET),ORL@CHA,Orlando Magic,"Penda, Noah",Out,hamstring,,,0
-2026-12-29 16:00,2026-12-29,07:00 (ET),ORL@CHA,Orlando Magic,"Richardson, Jase",Available,Injury/Illness - Concussion Protocol,17.9,6.7,0
-2026-12-29 16:00,2026-12-29,07:00 (ET),ORL@CHA,Orlando Magic,"Wagner, Franz",Out,Injury/Illness - Left Ankle Sprain Injury/Illness - Concussion-like,36.2,20.4,1
-2026-12-29 16:00,2026-12-29,07:00 (ET),ORL@CHA,Charlotte Hornets,"Diabate, Moussa",Probable,symptoms,30.5,19.0,0
-2026-12-29 16:00,2026-12-29,07:00 (ET),ORL@CHA,Charlotte Hornets,"Knueppel, Kon",Out,Injury/Illness - Left Hamstring Strain Injury/Illness - Right Patellar,6.0,-2.6,0
-2026-12-29 16:00,2026-12-29,07:00 (ET),ORL@CHA,Charlotte Hornets,"Reid, Naz",Probable,Tendinopathy,31.9,13.1,0
-2026-12-29 16:00,2026-12-29,07:00 (ET),ORL@CHA,Charlotte Hornets,"White, Coby",Out,Injury/Illness - Left Groin Strain,23.1,18.2,1
-2026-12-29 16:00,2026-12-29,08:00 (ET),MIA@DAL,Miami Heat,"Donaldson, Tre",Out,G League - Two-Way,2.0,-34.5,0
-2026-12-29 16:00,2026-12-29,08:00 (ET),MIA@DAL,Miami Heat,"Goldin, Vladislav",Out,G League - Two-Way,,,0
-2026-12-29 16:00,2026-12-29,08:00 (ET),MIA@DAL,Dallas Mavericks,"Howard, Jett",Out,Injury/Illness - Right Knee Sprain Injury/Illness - Left Knee Injury,3.6,8.5,0
-2026-12-29 16:00,2026-12-29,08:00 (ET),MIA@DAL,Dallas Mavericks,"Irving, Kyrie",Out,Management Injury/Illness - Right Ankle,30.8,19.6,1
-2026-12-29 16:00,2026-12-29,08:00 (ET),MIA@DAL,Dallas Mavericks,"Lawal, Tobi",Out,Impingement,4.5,13.2,0
-2026-12-29 16:00,2026-12-29,08:00 (ET),MIA@DAL,Dallas Mavericks,"Lively II, Dereck",Out,Injury/Illness - Right Foot Surgery,,,0
-2026-12-29 16:00,2026-12-29,08:00 (ET),MIA@DAL,Dallas Mavericks,"Martin, Caleb",Available,Injury/Illness - Right Thumb Splint Injury/Illness - Left Fourth Finger,21.9,14.4,0
-2026-12-29 16:00,2026-12-29,08:00 (ET),MIA@DAL,Dallas Mavericks,"Washington, P.J.",Out,Sprain,29.6,12.9,0
-2026-12-29 16:00,2026-12-29,08:00 (ET),MIL@OKC,Milwaukee Bucks,"Jaquez Jr., Jaime",Out,Injury/Illness - Left Ankle Synovitis,27.8,15.0,0
-2026-12-29 16:00,2026-12-29,08:00 (ET),MIL@OKC,Milwaukee Bucks,"Jones, Kam",Out,G League - Two-Way Injury/Illness - Right External Oblique,,,0
-2026-12-29 16:00,2026-12-29,08:00 (ET),MIL@OKC,Milwaukee Bucks,"Kuzma, Kyle",Out,Muscle Strain,27.9,12.4,0
-2026-12-29 16:00,2026-12-29,08:00 (ET),MIL@OKC,Milwaukee Bucks,"Rollins, Ryan",Out,Injury/Illness - Lumbar Spine Spasm,25.1,12.6,0
-2026-12-29 16:00,2026-12-29,08:00 (ET),MIL@OKC,Milwaukee Bucks,"Turner, Myles",Out,Injury/Illness - Right MCL Sprain Injury/Illness - Right Knee/ Injury,26.2,11.1,0
-2026-12-29 16:00,2026-12-29,08:00 (ET),MIL@OKC,Oklahoma City Thunder,"Holmgren, Chet",Out,Recovery Injury/Illness - Left Knee/ Torn ACL-,30.0,19.1,1
-2026-12-29 16:00,2026-12-29,08:00 (ET),MIL@OKC,Oklahoma City Thunder,"Mitchell, Ajay",Out,MCL,28.8,17.9,0
-2026-12-29 16:00,2026-12-29,08:00 (ET),MIL@OKC,Oklahoma City Thunder,"Sorber, Thomas",Out,Injury/Illness - Right Knee Surgery,,,0
-2026-12-29 16:00,2026-12-29,08:00 (ET),MIL@OKC,Oklahoma City Thunder,"Wallace, Cason",Out,Injury/Illness - Left Shoulder Surgery,16.3,13.1,0
-2026-12-29 16:00,2026-12-29,08:00 (ET),MIL@OKC,Oklahoma City Thunder,"Williams, Jalen",Out,Injury/Illness - Left Ankle Surgery,31.7,11.4,0
-2026-12-29 16:00,2026-12-29,08:00 (ET),MIL@OKC,Oklahoma City Thunder,"Williams, Jaylin",Out,Injury/Illness - Illness,17.1,3.5,0
-2026-12-29 16:00,2026-12-29,08:00 (ET),SAS@MEM,San Antonio Spurs,"Fox, De'Aaron",Out,Injury/Illness - Right Hamstring Strain,29.1,13.4,0
-2026-12-29 16:00,2026-12-29,08:00 (ET),SAS@MEM,San Antonio Spurs,"Johnson, Keldon",Out,Injury/Illness - Right Hamstring Strain,24.0,12.7,0
-2026-12-29 16:00,2026-12-29,08:00 (ET),SAS@MEM,San Antonio Spurs,"McLaughlin, Jordan",Questionable,Injury/Illness - Illness,10.5,12.2,0
-2026-12-29 16:00,2026-12-29,08:00 (ET),SAS@MEM,San Antonio Spurs,"Quaintance, Jayden",Out,Injury/Illness - Right Knee Surgery,,,0
-2026-12-29 16:00,2026-12-29,08:00 (ET),SAS@MEM,San Antonio Spurs,"Wembanyama, Victor",Questionable,Injury/Illness - Left Ankle Sprain Injury/Illness - Left 5th Metatarsal,30.8,37.2,0
-2026-12-29 16:00,2026-12-29,08:00 (ET),SAS@MEM,Memphis Grizzlies,"Jackson, GG",Out,Fracture,15.0,10.3,0
-2026-12-29 16:00,2026-12-29,08:00 (ET),SAS@MEM,Memphis Grizzlies,"Jerome, Ty",Out,Injury/Illness - Right Hamstring Strain,29.5,21.3,1
-2026-12-29 16:00,2026-12-29,08:00 (ET),SAS@MEM,Memphis Grizzlies,"Lopez, Karim",Out,Injury/Illness - Right Hamstring Strain,3.0,16.7,0
-2026-12-29 16:00,2026-12-29,08:00 (ET),SAS@MEM,Memphis Grizzlies,"Murray, Kris",Questionable,Injury/Illness - Low Back Soreness,15.3,11.4,0
-2026-12-29 16:00,2026-12-29,08:00 (ET),SAS@MEM,Memphis Grizzlies,"Post, Quinten",Out,Injury/Illness - Left Ankle Sprain,11.4,7.8,0
-2026-12-29 16:00,2026-12-29,08:00 (ET),SAS@MEM,Memphis Grizzlies,"Saunders, Richie",Out,Injury/Illness - Right Knee Surgery,,,0
-2026-12-29 16:00,2026-12-29,10:00 (ET),BKN@POR,Brooklyn Nets,"Johnson, Chaney",Out,G League - Two-Way,15.9,6.8,0
-2026-12-29 16:00,2026-12-29,10:00 (ET),BKN@POR,Brooklyn Nets,"Powell, Drake",Out,G League - On Assignment,7.2,9.5,0
-2026-12-29 16:00,2026-12-29,10:00 (ET),BKN@POR,Brooklyn Nets,"Saraf, Ben",Out,G League - On Assignment,6.0,17.9,0
-2026-12-29 16:00,2026-12-29,10:00 (ET),BKN@POR,Brooklyn Nets,"Traore, Nolan",Out,Injury/Illness - Right Hamstring Strain,22.3,17.2,0
-2026-12-29 16:00,2026-12-29,10:00 (ET),BKN@POR,Portland Trail Blazers,"Carlson, Branden",Questionable,G League - On Assignment,8.6,5.7,0
-2026-12-29 16:00,2026-12-29,10:00 (ET),BKN@POR,Portland Trail Blazers,"Clingan, Donovan",Questionable,Injury/Illness - Right Ankle Sprain,26.7,20.8,0
-2026-12-29 16:00,2026-12-29,10:00 (ET),BKN@POR,Portland Trail Blazers,"Kent, Jayson",Questionable,G League - Two-Way,12.3,5.9,0
-2026-12-29 16:00,2026-12-29,10:00 (ET),BKN@POR,Portland Trail Blazers,"Krejci, Vit",Out,Injury/Illness - Left Ankle Fracture Injury/Illness - Right Calf Injury,10.3,7.1,0
-2026-12-29 16:00,2026-12-29,10:00 (ET),BKN@POR,Portland Trail Blazers,"Lillard, Damian",Available,Management Injury/Illness - Right Meniscus,29.9,18.4,0
-2026-12-29 16:00,2026-12-29,10:00 (ET),BKN@POR,Portland Trail Blazers,"Sharpe, Shaedon",Out,Surgery,,,0
-2026-12-29 16:00,2026-12-29,10:00 (ET),BKN@POR,Portland Trail Blazers,"Tonje, John",Questionable,G League - Two-Way,4.4,18.6,0
-2026-12-29 16:00,2026-12-29,10:00 (ET),BKN@POR,Portland Trail Blazers,"Yang, Hansen",Questionable,G League - On Assignment,,,0
-2026-12-29 16:00,2026-12-29,10:00 (ET),BKN@POR,Portland Trail Blazers,"Youngblood, Chris",Out,G League - Two-Way Injury/Illness - Left Hamstring Injury,13.3,10.2,0
-2026-12-29 16:00,2026-12-29,10:00 (ET),PHI@SAC,Philadelphia 76ers,"Brown, Jaylen",Out,Management Injury/Illness - Left Ankle,33.2,18.5,1
-2026-12-29 16:00,2026-12-29,10:00 (ET),PHI@SAC,Philadelphia 76ers,"Embiid, Joel",Questionable,Sprain/Bone Bruise Injury Management Injury/Illness - Right Achilles Tendon,31.8,18.7,0
-2026-12-29 16:00,2026-12-29,10:00 (ET),PHI@SAC,Philadelphia 76ers,"Hukporti, Ariel",Out,Rupture / Tear Injury/Illness - Low Back/Sciatica,,,0
-2026-12-29 16:00,2026-12-29,10:00 (ET),PHI@SAC,Philadelphia 76ers,"James, LeBron",Questionable,Management,32.3,19.3,0
-2026-12-29 16:00,2026-12-29,10:00 (ET),PHI@SAC,Sacramento Kings,"Black, Leaky",Out,Injury/Illness - Left Plantar Fasciitis,17.2,11.5,0
-2026-12-29 16:00,2026-12-29,10:00 (ET),PHI@SAC,Sacramento Kings,"Mogbo, Jonathan",Out,G League - Two-Way Injury/Illness - Left Ankle Injury,14.4,7.3,0
-2026-12-29 16:00,2026-12-29,10:00 (ET),PHI@SAC,Sacramento Kings,"Murray, Keegan",Out,Management,31.2,8.7,0
-2026-12-29 16:00,2026-12-29,10:00 (ET),PHI@SAC,Sacramento Kings,"Pedulla, Sean",Out,G League - Two-Way Injury/Illness - Right Achilles Tendon,,,0
-2026-12-29 16:00,2026-12-29,10:00 (ET),PHI@SAC,Sacramento Kings,"Simmons, Ben",Out,Repair / Surgery,,,0
-2026-12-29 16:00,2026-12-29,10:30 (ET),HOU@LAL,Houston Rockets,"Copeland, Quadir",Out,G League - Two-Way,,,0
-2026-12-29 16:00,2026-12-29,10:30 (ET),HOU@LAL,Houston Rockets,"Eason, Tari",Questionable,Injury/Illness - Left IT Band Tightness,23.7,14.5,0
-2026-12-29 16:00,2026-12-29,10:30 (ET),HOU@LAL,Houston Rockets,"Phillips, Julian",Out,G League - Two-Way,,,0
-2026-12-29 16:00,2026-12-29,10:30 (ET),HOU@LAL,Houston Rockets,"Thornton, Bruce",Out,G League - On Assignment,3.9,11.6,0
-2026-12-29 16:00,2026-12-29,10:30 (ET),HOU@LAL,Los Angeles Lakers,"Carr, Cameron",Out,Injury/Illness - Right Hip Contusion Injury/Illness - Right Quadriceps,6.0,7.6,0
-2026-12-29 16:00,2026-12-29,10:30 (ET),HOU@LAL,Los Angeles Lakers,"Doncic, Luka",Questionable,Contusion,36.4,27.4,0
-2026-12-29 16:00,2026-12-29,10:30 (ET),HOU@LAL,Los Angeles Lakers,"Grimes, Quentin",Available,Injury/Illness - Right Finger Splint,28.3,12.7,0
-2026-12-29 16:00,2026-12-29,10:30 (ET),HOU@LAL,Los Angeles Lakers,"Thiero, Adou",Available,Injury/Illness - Face Mask,8.2,9.5,0
-2026-12-29 16:00,2026-12-30,07:00 (ET),NOP@DET,New Orleans Pelicans,,NOT YET SUBMITTED,,,,0
-2026-12-29 16:00,2026-12-30,07:00 (ET),NOP@DET,Detroit Pistons,"Collins, John",Out,Injury/Illness - Left Ankle Sprain Injury/Illness - Right Knee,25.8,14.2,0
-2026-12-29 16:00,2026-12-30,07:00 (ET),NOP@DET,Detroit Pistons,"Cunningham, Cade",Out,Tendinopathy Injury/Illness - Right Hamstring Injury,34.8,21.9,1
-2026-12-29 16:00,2026-12-30,07:00 (ET),NOP@DET,Detroit Pistons,"Duren, Jalen",Questionable,Management,19.0,30.0,0
-2026-12-29 16:00,2026-12-30,07:00 (ET),NOP@DET,Detroit Pistons,"Onyenso, Ugonna",Out,G League - Two-Way Injury/Illness - Right Knee,,,0
-2026-12-29 16:00,2026-12-30,07:00 (ET),NOP@DET,Detroit Pistons,"Prince, Taurean",Out,Arthroscopy,7.3,8.7,0
-2026-12-29 16:00,2026-12-30,07:00 (ET),NOP@DET,Detroit Pistons,"Smith, Tolu",Questionable,Injury/Illness - Right Knee Sprain,5.2,17.6,0
-2026-12-29 16:00,2026-12-30,07:30 (ET),WAS@TOR,Washington Wizards,,NOT YET SUBMITTED,,,,0
-2026-12-29 16:00,2026-12-30,07:30 (ET),WAS@TOR,Toronto Raptors,,NOT YET SUBMITTED,,,,0
-2026-12-29 16:00,2026-12-30,08:00 (ET),BOS@CHI,Boston Celtics,,NOT YET SUBMITTED,,,,0
-2026-12-29 16:00,2026-12-30,08:00 (ET),BOS@CHI,Chicago Bulls,,NOT YET SUBMITTED,,,,0
-2026-12-29 16:00,2026-12-30,09:00 (ET),NYK@UTA,New York Knicks,,NOT YET SUBMITTED,,,,0
-2026-12-29 16:00,2026-12-30,09:00 (ET),NYK@UTA,Utah Jazz,,NOT YET SUBMITTED,,,,0
-2026-12-29 16:00,2026-12-30,09:00 (ET),PHI@PHX,Philadelphia 76ers,,NOT YET SUBMITTED,,,,0
-2026-12-29 16:00,2026-12-30,09:00 (ET),PHI@PHX,Phoenix Suns,,NOT YET SUBMITTED,,,,0
-2026-12-29 16:00,2026-12-30,10:00 (ET),HOU@GSW,Houston Rockets,,NOT YET SUBMITTED,,,,0
-2026-12-29 16:00,2026-12-30,10:00 (ET),HOU@GSW,Golden State Warriors,,NOT YET SUBMITTED,,,,0
+2026-12-29 16:30,2026-12-29,07:00 (ET),CHI@ATL,Chicago Bulls,"Awaka, Tobe",Out,G League - Two-Way,10.2,18.7,0
+2026-12-29 16:30,2026-12-29,07:00 (ET),CHI@ATL,Chicago Bulls,"Claxton, Nic",Probable,Injury/Illness - Left Midfoot Sprain,21.3,15.9,0
+2026-12-29 16:30,2026-12-29,07:00 (ET),CHI@ATL,Chicago Bulls,"Collins, Zach",Questionable,Injury/Illness - Illness,12.1,7.3,0
+2026-12-29 16:30,2026-12-29,07:00 (ET),CHI@ATL,Chicago Bulls,"Sellers, Jaylin",Out,G League - Two-Way,10.0,15.9,0
+2026-12-29 16:30,2026-12-29,07:00 (ET),CHI@ATL,Chicago Bulls,"Smith, Jalen",Out,Injury/Illness - Left Calf Strain,25.6,20.6,1
+2026-12-29 16:30,2026-12-29,07:00 (ET),CHI@ATL,Chicago Bulls,"Swain, Dailyn",Out,G League - On Assignment,7.8,6.1,0
+2026-12-29 16:30,2026-12-29,07:00 (ET),CHI@ATL,Atlanta Hawks,"Castro, Rafael",Doubtful,G League - Two-Way,,,0
+2026-12-29 16:30,2026-12-29,07:00 (ET),CHI@ATL,Atlanta Hawks,"Gueye, Mouhamed",Out,Injury/Illness - Left Foot Fracture,,,0
+2026-12-29 16:30,2026-12-29,07:00 (ET),CHI@ATL,Atlanta Hawks,"Johnson, Jalen",Out,Injury/Illness - Left Ankle Sprain,33.9,18.0,1
+2026-12-29 16:30,2026-12-29,07:00 (ET),CHI@ATL,Atlanta Hawks,"Kispert, Corey",Questionable,Personal Reasons,12.9,22.8,0
+2026-12-29 16:30,2026-12-29,07:00 (ET),CHI@ATL,Atlanta Hawks,"McCollum, CJ",Probable,Injury/Illness - Left Calf Strain,26.4,14.9,0
+2026-12-29 16:30,2026-12-29,07:00 (ET),CHI@ATL,Atlanta Hawks,"Newell, Asa",Out,Injury/Illness - Left Great Toe Surgery Injury/Illness - Right ACL Repair /,11.0,9.9,0
+2026-12-29 16:30,2026-12-29,07:00 (ET),CHI@ATL,Atlanta Hawks,"Veesaar, Henri",Out,Surgery Injury/Illness - Left Achilles Tendinitis,,,0
+2026-12-29 16:30,2026-12-29,07:00 (ET),CHI@ATL,Atlanta Hawks,"Wiggins, Aaron",Out,/ Tendinopathy Injury/Illness - Right Knee Injury,25.3,14.4,0
+2026-12-29 16:30,2026-12-29,07:00 (ET),LAC@IND,LA Clippers,"Beal, Bradley",Out,Management,,,0
+2026-12-29 16:30,2026-12-29,07:00 (ET),LAC@IND,LA Clippers,"Garland, Darius",Doubtful,Injury/Illness - Left Ankle Sprain,32.9,15.0,0
+2026-12-29 16:30,2026-12-29,07:00 (ET),LAC@IND,LA Clippers,"Jackson, Isaiah",Probable,Injury/Illness - Illness,16.7,18.8,0
+2026-12-29 16:30,2026-12-29,07:00 (ET),LAC@IND,LA Clippers,"Martinelli, Nick",Out,G League - Two-Way Injury/Illness - Right Foot,4.3,22.0,0
+2026-12-29 16:30,2026-12-29,07:00 (ET),LAC@IND,LA Clippers,"Miller, Baba",Probable,Inflammation / Soreness Injury/Illness - Left Rotator Cuff,7.5,18.8,0
+2026-12-29 16:30,2026-12-29,07:00 (ET),LAC@IND,LA Clippers,"Miller, Jordan",Out,Surgery,,,0
+2026-12-29 16:30,2026-12-29,07:00 (ET),LAC@IND,Indiana Pacers,"Haliburton, Tyrese",Out,Injury/Illness - Left Hamstring Strain Injury/Illness - Left 5th Metatarsal,33.0,25.5,1
+2026-12-29 16:30,2026-12-29,07:00 (ET),LAC@IND,Indiana Pacers,"Jackson, Quenton",Out,Fracture (Jones Fracture),21.6,14.3,0
+2026-12-29 16:30,2026-12-29,07:00 (ET),LAC@IND,Indiana Pacers,"Sheppard, Ben",Out,Injury/Illness - Left Meniscus Surgery,12.0,1.8,0
+2026-12-29 16:30,2026-12-29,07:00 (ET),LAC@IND,Indiana Pacers,"Siakam, Pascal",Questionable,Personal Reasons,31.8,18.8,0
+2026-12-29 16:30,2026-12-29,07:00 (ET),LAC@IND,Indiana Pacers,"Walker, Jarace",Questionable,Injury/Illness - Illness Injury/Illness - Right High Ankle,17.5,9.4,0
+2026-12-29 16:30,2026-12-29,07:00 (ET),ORL@CHA,Orlando Magic,"Banchero, Paolo",Out,Sprain Injury/Illness - Left Ruptured pectoral,34.0,25.9,1
+2026-12-29 16:30,2026-12-29,07:00 (ET),ORL@CHA,Orlando Magic,"Bitadze, Goga",Out,tendon Injury/Illness - Left Knee Injury,15.1,15.3,0
+2026-12-29 16:30,2026-12-29,07:00 (ET),ORL@CHA,Orlando Magic,"Isaac, Jonathan",Out,Management Injury/Illness - Left Ankle injury,,,0
+2026-12-29 16:30,2026-12-29,07:00 (ET),ORL@CHA,Orlando Magic,"Nelson, Izaiyah",Out,recovery Injury/Illness - Right Partially torn,,,0
+2026-12-29 16:30,2026-12-29,07:00 (ET),ORL@CHA,Orlando Magic,"Penda, Noah",Out,hamstring,,,0
+2026-12-29 16:30,2026-12-29,07:00 (ET),ORL@CHA,Orlando Magic,"Richardson, Jase",Available,Injury/Illness - Concussion Protocol,17.9,6.7,0
+2026-12-29 16:30,2026-12-29,07:00 (ET),ORL@CHA,Orlando Magic,"Wagner, Franz",Out,Injury/Illness - Left Ankle Sprain Injury/Illness - Concussion-like,36.2,20.4,1
+2026-12-29 16:30,2026-12-29,07:00 (ET),ORL@CHA,Charlotte Hornets,"Diabate, Moussa",Probable,symptoms,30.5,19.0,0
+2026-12-29 16:30,2026-12-29,07:00 (ET),ORL@CHA,Charlotte Hornets,"Knueppel, Kon",Out,Injury/Illness - Left Hamstring Strain Injury/Illness - Right Patellar,6.0,-2.6,0
+2026-12-29 16:30,2026-12-29,07:00 (ET),ORL@CHA,Charlotte Hornets,"Reid, Naz",Probable,Tendinopathy,31.9,13.1,0
+2026-12-29 16:30,2026-12-29,07:00 (ET),ORL@CHA,Charlotte Hornets,"White, Coby",Out,Injury/Illness - Left Groin Strain,23.1,18.2,1
+2026-12-29 16:30,2026-12-29,08:00 (ET),MIA@DAL,Miami Heat,"Donaldson, Tre",Out,G League - Two-Way,2.0,-34.5,0
+2026-12-29 16:30,2026-12-29,08:00 (ET),MIA@DAL,Miami Heat,"Goldin, Vladislav",Out,G League - Two-Way,,,0
+2026-12-29 16:30,2026-12-29,08:00 (ET),MIA@DAL,Dallas Mavericks,"Howard, Jett",Out,Injury/Illness - Right Knee Sprain Injury/Illness - Left Knee Injury,3.6,8.5,0
+2026-12-29 16:30,2026-12-29,08:00 (ET),MIA@DAL,Dallas Mavericks,"Irving, Kyrie",Out,Management Injury/Illness - Right Ankle,30.8,19.6,1
+2026-12-29 16:30,2026-12-29,08:00 (ET),MIA@DAL,Dallas Mavericks,"Lawal, Tobi",Out,Impingement,4.5,13.2,0
+2026-12-29 16:30,2026-12-29,08:00 (ET),MIA@DAL,Dallas Mavericks,"Lively II, Dereck",Out,Injury/Illness - Right Foot Surgery,,,0
+2026-12-29 16:30,2026-12-29,08:00 (ET),MIA@DAL,Dallas Mavericks,"Martin, Caleb",Available,Injury/Illness - Right Thumb Splint Injury/Illness - Left Fourth Finger,21.9,14.4,0
+2026-12-29 16:30,2026-12-29,08:00 (ET),MIA@DAL,Dallas Mavericks,"Washington, P.J.",Out,Sprain,29.6,12.9,0
+2026-12-29 16:30,2026-12-29,08:00 (ET),MIL@OKC,Milwaukee Bucks,"Jaquez Jr., Jaime",Out,Injury/Illness - Left Ankle Synovitis,27.8,15.0,0
+2026-12-29 16:30,2026-12-29,08:00 (ET),MIL@OKC,Milwaukee Bucks,"Jones, Kam",Out,G League - Two-Way Injury/Illness - Right External Oblique,,,0
+2026-12-29 16:30,2026-12-29,08:00 (ET),MIL@OKC,Milwaukee Bucks,"Kuzma, Kyle",Out,Muscle Strain,27.9,12.4,0
+2026-12-29 16:30,2026-12-29,08:00 (ET),MIL@OKC,Milwaukee Bucks,"Rollins, Ryan",Out,Injury/Illness - Lumbar Spine Spasm,25.1,12.6,0
+2026-12-29 16:30,2026-12-29,08:00 (ET),MIL@OKC,Milwaukee Bucks,"Turner, Myles",Out,Injury/Illness - Right MCL Sprain Injury/Illness - Right Knee/ Injury,26.2,11.1,0
+2026-12-29 16:30,2026-12-29,08:00 (ET),MIL@OKC,Oklahoma City Thunder,"Holmgren, Chet",Out,Recovery Injury/Illness - Left Knee/ Torn ACL-,30.0,19.1,1
+2026-12-29 16:30,2026-12-29,08:00 (ET),MIL@OKC,Oklahoma City Thunder,"Mitchell, Ajay",Out,MCL,28.8,17.9,0
+2026-12-29 16:30,2026-12-29,08:00 (ET),MIL@OKC,Oklahoma City Thunder,"Sorber, Thomas",Out,Injury/Illness - Right Knee Surgery,,,0
+2026-12-29 16:30,2026-12-29,08:00 (ET),MIL@OKC,Oklahoma City Thunder,"Wallace, Cason",Out,Injury/Illness - Left Shoulder Surgery,16.3,13.1,0
+2026-12-29 16:30,2026-12-29,08:00 (ET),MIL@OKC,Oklahoma City Thunder,"Williams, Jalen",Out,Injury/Illness - Left Ankle Surgery,31.7,11.4,0
+2026-12-29 16:30,2026-12-29,08:00 (ET),MIL@OKC,Oklahoma City Thunder,"Williams, Jaylin",Out,Injury/Illness - Illness,17.1,3.5,0
+2026-12-29 16:30,2026-12-29,08:00 (ET),SAS@MEM,San Antonio Spurs,"Fox, De'Aaron",Out,Injury/Illness - Right Hamstring Strain,29.1,13.4,0
+2026-12-29 16:30,2026-12-29,08:00 (ET),SAS@MEM,San Antonio Spurs,"Johnson, Keldon",Out,Injury/Illness - Right Hamstring Strain,24.0,12.7,0
+2026-12-29 16:30,2026-12-29,08:00 (ET),SAS@MEM,San Antonio Spurs,"McLaughlin, Jordan",Questionable,Injury/Illness - Illness,10.5,12.2,0
+2026-12-29 16:30,2026-12-29,08:00 (ET),SAS@MEM,San Antonio Spurs,"Quaintance, Jayden",Out,Injury/Illness - Right Knee Surgery,,,0
+2026-12-29 16:30,2026-12-29,08:00 (ET),SAS@MEM,San Antonio Spurs,"Wembanyama, Victor",Questionable,Injury/Illness - Left Ankle Sprain Injury/Illness - Left 5th Metatarsal,30.8,37.2,0
+2026-12-29 16:30,2026-12-29,08:00 (ET),SAS@MEM,Memphis Grizzlies,"Jackson, GG",Out,Fracture,15.0,10.3,0
+2026-12-29 16:30,2026-12-29,08:00 (ET),SAS@MEM,Memphis Grizzlies,"Jerome, Ty",Out,Injury/Illness - Right Hamstring Strain,29.5,21.3,1
+2026-12-29 16:30,2026-12-29,08:00 (ET),SAS@MEM,Memphis Grizzlies,"Lopez, Karim",Out,Injury/Illness - Right Hamstring Strain,3.0,16.7,0
+2026-12-29 16:30,2026-12-29,08:00 (ET),SAS@MEM,Memphis Grizzlies,"Murray, Kris",Questionable,Injury/Illness - Low Back Soreness,15.3,11.4,0
+2026-12-29 16:30,2026-12-29,08:00 (ET),SAS@MEM,Memphis Grizzlies,"Post, Quinten",Out,Injury/Illness - Left Ankle Sprain,11.4,7.8,0
+2026-12-29 16:30,2026-12-29,08:00 (ET),SAS@MEM,Memphis Grizzlies,"Saunders, Richie",Out,Injury/Illness - Right Knee Surgery,,,0
+2026-12-29 16:30,2026-12-29,10:00 (ET),BKN@POR,Brooklyn Nets,"Johnson, Chaney",Out,G League - Two-Way,15.9,6.8,0
+2026-12-29 16:30,2026-12-29,10:00 (ET),BKN@POR,Brooklyn Nets,"Powell, Drake",Out,G League - On Assignment,7.2,9.5,0
+2026-12-29 16:30,2026-12-29,10:00 (ET),BKN@POR,Brooklyn Nets,"Saraf, Ben",Out,G League - On Assignment,6.0,17.9,0
+2026-12-29 16:30,2026-12-29,10:00 (ET),BKN@POR,Brooklyn Nets,"Traore, Nolan",Out,Injury/Illness - Right Hamstring Strain,22.3,17.2,0
+2026-12-29 16:30,2026-12-29,10:00 (ET),BKN@POR,Portland Trail Blazers,"Carlson, Branden",Questionable,G League - On Assignment,8.6,5.7,0
+2026-12-29 16:30,2026-12-29,10:00 (ET),BKN@POR,Portland Trail Blazers,"Clingan, Donovan",Questionable,Injury/Illness - Right Ankle Sprain,26.7,20.8,0
+2026-12-29 16:30,2026-12-29,10:00 (ET),BKN@POR,Portland Trail Blazers,"Kent, Jayson",Questionable,G League - Two-Way,12.3,5.9,0
+2026-12-29 16:30,2026-12-29,10:00 (ET),BKN@POR,Portland Trail Blazers,"Krejci, Vit",Out,Injury/Illness - Left Ankle Fracture Injury/Illness - Right Calf Injury,10.3,7.1,0
+2026-12-29 16:30,2026-12-29,10:00 (ET),BKN@POR,Portland Trail Blazers,"Lillard, Damian",Available,Management Injury/Illness - Right Meniscus,29.9,18.4,0
+2026-12-29 16:30,2026-12-29,10:00 (ET),BKN@POR,Portland Trail Blazers,"Sharpe, Shaedon",Out,Surgery,,,0
+2026-12-29 16:30,2026-12-29,10:00 (ET),BKN@POR,Portland Trail Blazers,"Tonje, John",Questionable,G League - Two-Way,4.4,18.6,0
+2026-12-29 16:30,2026-12-29,10:00 (ET),BKN@POR,Portland Trail Blazers,"Yang, Hansen",Questionable,G League - On Assignment,,,0
+2026-12-29 16:30,2026-12-29,10:00 (ET),BKN@POR,Portland Trail Blazers,"Youngblood, Chris",Out,G League - Two-Way Injury/Illness - Left Hamstring Injury,13.3,10.2,0
+2026-12-29 16:30,2026-12-29,10:00 (ET),PHI@SAC,Philadelphia 76ers,"Brown, Jaylen",Out,Management Injury/Illness - Left Ankle,33.2,18.5,1
+2026-12-29 16:30,2026-12-29,10:00 (ET),PHI@SAC,Philadelphia 76ers,"Embiid, Joel",Questionable,Sprain/Bone Bruise Injury Management Injury/Illness - Right Achilles Tendon,31.8,18.7,0
+2026-12-29 16:30,2026-12-29,10:00 (ET),PHI@SAC,Philadelphia 76ers,"Hukporti, Ariel",Out,Rupture / Tear Injury/Illness - Low Back/Sciatica,,,0
+2026-12-29 16:30,2026-12-29,10:00 (ET),PHI@SAC,Philadelphia 76ers,"James, LeBron",Questionable,Management,32.3,19.3,0
+2026-12-29 16:30,2026-12-29,10:00 (ET),PHI@SAC,Sacramento Kings,"Black, Leaky",Out,Injury/Illness - Left Plantar Fasciitis,17.2,11.5,0
+2026-12-29 16:30,2026-12-29,10:00 (ET),PHI@SAC,Sacramento Kings,"Mogbo, Jonathan",Out,G League - Two-Way Injury/Illness - Left Ankle Injury,14.4,7.3,0
+2026-12-29 16:30,2026-12-29,10:00 (ET),PHI@SAC,Sacramento Kings,"Murray, Keegan",Out,Management,31.2,8.7,0
+2026-12-29 16:30,2026-12-29,10:00 (ET),PHI@SAC,Sacramento Kings,"Pedulla, Sean",Out,G League - Two-Way Injury/Illness - Right Achilles Tendon,,,0
+2026-12-29 16:30,2026-12-29,10:00 (ET),PHI@SAC,Sacramento Kings,"Simmons, Ben",Out,Repair / Surgery,,,0
+2026-12-29 16:30,2026-12-29,10:30 (ET),HOU@LAL,Houston Rockets,"Copeland, Quadir",Out,G League - Two-Way,,,0
+2026-12-29 16:30,2026-12-29,10:30 (ET),HOU@LAL,Houston Rockets,"Eason, Tari",Questionable,Injury/Illness - Left IT Band Tightness,23.7,14.5,0
+2026-12-29 16:30,2026-12-29,10:30 (ET),HOU@LAL,Houston Rockets,"Phillips, Julian",Out,G League - Two-Way,,,0
+2026-12-29 16:30,2026-12-29,10:30 (ET),HOU@LAL,Houston Rockets,"Thornton, Bruce",Out,G League - On Assignment,3.9,11.6,0
+2026-12-29 16:30,2026-12-29,10:30 (ET),HOU@LAL,Los Angeles Lakers,"Carr, Cameron",Out,Injury/Illness - Right Hip Contusion Injury/Illness - Right Quadriceps,6.0,7.6,0
+2026-12-29 16:30,2026-12-29,10:30 (ET),HOU@LAL,Los Angeles Lakers,"Doncic, Luka",Questionable,Contusion,36.4,27.4,0
+2026-12-29 16:30,2026-12-29,10:30 (ET),HOU@LAL,Los Angeles Lakers,"Grimes, Quentin",Available,Injury/Illness - Right Finger Splint,28.3,12.7,0
+2026-12-29 16:30,2026-12-29,10:30 (ET),HOU@LAL,Los Angeles Lakers,"Thiero, Adou",Available,Injury/Illness - Face Mask,8.2,9.5,0
+2026-12-29 16:30,2026-12-30,07:00 (ET),NOP@DET,New Orleans Pelicans,"Bey, Saddiq",Questionable,Injury/Illness - Illness,30.3,14.7,0
+2026-12-29 16:30,2026-12-30,07:00 (ET),NOP@DET,New Orleans Pelicans,"Dia, Malik",Out,G League - Two-Way,4.5,5.8,0
+2026-12-29 16:30,2026-12-30,07:00 (ET),NOP@DET,New Orleans Pelicans,"Johnson, AJ",Out,G League - On Assignment,6.1,3.0,0
+2026-12-29 16:30,2026-12-30,07:00 (ET),NOP@DET,New Orleans Pelicans,"Pierre Jr., Jaron",Out,G League - Two-Way,14.1,6.5,0
+2026-12-29 16:30,2026-12-30,07:00 (ET),NOP@DET,New Orleans Pelicans,"Reese, Julian",Out,G League - Two-Way,5.3,8.2,0
+2026-12-29 16:30,2026-12-30,07:00 (ET),NOP@DET,Detroit Pistons,"Collins, John",Out,Injury/Illness - Left Ankle Sprain Injury/Illness - Right Knee,25.8,14.2,0
+2026-12-29 16:30,2026-12-30,07:00 (ET),NOP@DET,Detroit Pistons,"Cunningham, Cade",Out,Tendinopathy Injury/Illness - Right Hamstring Injury,34.8,21.9,1
+2026-12-29 16:30,2026-12-30,07:00 (ET),NOP@DET,Detroit Pistons,"Duren, Jalen",Questionable,Management,19.0,30.0,0
+2026-12-29 16:30,2026-12-30,07:00 (ET),NOP@DET,Detroit Pistons,"Onyenso, Ugonna",Out,G League - Two-Way Injury/Illness - Right Knee,,,0
+2026-12-29 16:30,2026-12-30,07:00 (ET),NOP@DET,Detroit Pistons,"Prince, Taurean",Out,Arthroscopy,7.3,8.7,0
+2026-12-29 16:30,2026-12-30,07:00 (ET),NOP@DET,Detroit Pistons,"Smith, Tolu",Questionable,Injury/Illness - Right Knee Sprain,5.2,17.6,0
+2026-12-29 16:30,2026-12-30,07:30 (ET),WAS@TOR,Washington Wizards,,NOT YET SUBMITTED,,,,0
+2026-12-29 16:30,2026-12-30,07:30 (ET),WAS@TOR,Toronto Raptors,"Barnes, Scottie",Out,Injury/Illness - Right Knee Strain Injury/Illness - Right Shin / Tibia,34.7,23.0,1
+2026-12-29 16:30,2026-12-30,07:30 (ET),WAS@TOR,Toronto Raptors,"Bittle, Nate",Questionable,Inflammation,,,0
+2026-12-29 16:30,2026-12-30,07:30 (ET),WAS@TOR,Toronto Raptors,"Jackson-Davis, Trayce",Out,Injury/Illness - Left Ankle Sprain,8.9,23.9,0
+2026-12-29 16:30,2026-12-30,07:30 (ET),WAS@TOR,Toronto Raptors,"Leonard, Kawhi",Out,Injury/Illness - Left Knee Surgery,26.0,20.2,1
+2026-12-29 16:30,2026-12-30,07:30 (ET),WAS@TOR,Toronto Raptors,"Quickley, Immanuel",Questionable,Injury/Illness - Right Finger Sprain,32.4,18.1,0
+2026-12-29 16:30,2026-12-30,08:00 (ET),BOS@CHI,Boston Celtics,,NOT YET SUBMITTED,,,,0
+2026-12-29 16:30,2026-12-30,08:00 (ET),BOS@CHI,Chicago Bulls,,NOT YET SUBMITTED,,,,0
+2026-12-29 16:30,2026-12-30,09:00 (ET),NYK@UTA,New York Knicks,,NOT YET SUBMITTED,,,,0
+2026-12-29 16:30,2026-12-30,09:00 (ET),NYK@UTA,Utah Jazz,,NOT YET SUBMITTED,,,,0
+2026-12-29 16:30,2026-12-30,09:00 (ET),PHI@PHX,Philadelphia 76ers,,NOT YET SUBMITTED,,,,0
+2026-12-29 16:30,2026-12-30,09:00 (ET),PHI@PHX,Phoenix Suns,,NOT YET SUBMITTED,,,,0
+2026-12-29 16:30,2026-12-30,10:00 (ET),HOU@GSW,Houston Rockets,,NOT YET SUBMITTED,,,,0
+2026-12-29 16:30,2026-12-30,10:00 (ET),HOU@GSW,Golden State Warriors,,NOT YET SUBMITTED,,,,0
